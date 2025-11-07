@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Public+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d9534f",
+                        "background-light": "#ffffff",
+                        "background-dark": "#1f2937",
+                        "card-light": "#f9fafb",
+                        "card-dark": "#374151"
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="bg-white dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700 shadow-sm sticky top-0 z-10">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center space-x-8">
+<a class="flex items-center space-x-2 text-gray-900 dark:text-white" href="#">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<span class="text-xl font-bold">Pawsitive</span>
+</a>
+<nav class="hidden md:flex items-center space-x-6">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Veterinarians</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Pet Sitters</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Pet Shops</a>
+<a class="text-sm font-bold text-primary dark:text-primary" href="#">Lost &amp; Found</a>
+</nav>
+</div>
+<div class="flex items-center space-x-4">
+<button class="p-2 rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-700 dark:hover:text-gray-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkPRX0EFB0RdR4lRLzCxjHOZFyGhp0zdDiEwtOnrmwe9PlYjtcbXtnlR5m-MZ3L5dBBPDm4lsIvvI6N1VmJwcsAP92TmOiIaiStBbJ_NeZ74faInFkSB6blzS4_9w9G6IrgmXjap8OnbfxsvQkvneCnQvZiw771mUFCMa93akFPNr4c8ouJyV1nWjsBoplByZkadC7oD28YzZRn0HLS-p_PTpMsfIkjh5wt-N2UJ1mfikzruqlixDP94nq4ZnijBk1Kz6pkPdn1bg");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow bg-gray-50 dark:bg-gray-900">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+<div class="max-w-5xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
+<div class="space-y-2">
+<h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white">Lost Pets</h1>
+<p class="text-gray-600 dark:text-gray-300 max-w-2xl">
+                                Help reunite lost pets with their families. Browse listings of lost pets in your area or post a new listing if you've lost or found a pet.
+                            </p>
+</div>
+<button class="flex-shrink-0 bg-primary text-white font-bold py-2 px-6 rounded-lg shadow-md hover:bg-primary/90 transition-all duration-200 ease-in-out self-start md:self-center">
+                            Create New Ad
+                        </button>
+</div>
+<div class="bg-white dark:bg-card-dark p-6 rounded-xl shadow-sm mb-8">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-primary focus:border-primary" placeholder="Search by name, breed..." type="text"/>
+</div>
+<select class="w-full bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-primary focus:border-primary">
+<option>Pet Type</option>
+<option>Dog</option>
+<option>Cat</option>
+<option>Bird</option>
+</select>
+<select class="w-full bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-primary focus:border-primary">
+<option>City</option>
+<option>New York</option>
+<option>Los Angeles</option>
+</select>
+<select class="w-full bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-primary focus:border-primary">
+<option>Status</option>
+<option>Lost</option>
+<option>Found</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-white dark:bg-card-dark rounded-xl shadow-sm overflow-hidden group">
+<div class="relative">
+<div class="w-full h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBbe8uw85SFU93zRIvjP465GA-z24DhS2eIDhA0uZs5BkPWkjBexBjtosbpRQqPe7zTlNe9E4-sOHi87dvuSz_mnzC-8ptf3dAH5JD4oUzBx_jbEdTJzDKtxpqBS6D_3aU4_giD8VlhFi41nqCq8yUl4X31Ki8wka0lMemdIa6eEpG7hcuxl0pG4VWbkkwTemyLhwpIbsL1plfDGCLJcDMxqssyopWnB7wxdT3qzTLDG7CIt_vJmKYNrcXMPkWShaGSZ74Y7TRRcrA");'></div>
+<div class="absolute top-3 left-3 bg-red-500/80 text-white text-xs font-bold px-2 py-1 rounded-full">Lost</div>
+</div>
+<div class="p-4 space-y-3">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Max</h3>
+<div class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<p><span class="font-semibold">Type:</span> Dog, Golden Retriever</p>
+<p><span class="font-semibold">Last Seen:</span> 123 Oak St, 07/15/2024</p>
+<p class="truncate">Max is a friendly golden retriever who went missing from our backyard.</p>
+<p class="text-xs text-gray-500 dark:text-gray-500">Owner: Sarah</p>
+</div>
+<a class="inline-block mt-2 text-sm font-semibold text-primary hover:underline" href="#">View Details</a>
+</div>
+</div>
+<div class="bg-white dark:bg-card-dark rounded-xl shadow-sm overflow-hidden group">
+<div class="relative">
+<div class="w-full h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBraOMzTOi1LbaQFgBx2VwfSZLB3vylbPtV6ij6PT8SYVutEkIMq8PA9jcZgKxbByg-Jm2EDVKw7V_HUEPWlsgwqZOgScns8EDjjLHd4zm4wvODZVeVWbZreaWZMD_FUaBP5W_L5FaSfCZVI-TY9o4VJoYw-Ohh8aHdHJwqgFgcq6N_KitM3jQhIovEPLFg1AT-ZteVHurkiwHEBRYCJKfZc_iUCTouWQ4Ppk7XjHtfRMb3m9MkdKmIa8LlB7uXAvqRNZpy9-4_-gI");'></div>
+<div class="absolute top-3 left-3 bg-gray-500/80 text-white text-xs font-bold px-2 py-1 rounded-full">Found</div>
+</div>
+<div class="p-4 space-y-3">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Bella</h3>
+<div class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<p><span class="font-semibold">Type:</span> Cat, Siamese</p>
+<p><span class="font-semibold">Found At:</span> 456 Pine Ave, 07/10/2024</p>
+<p class="truncate">Found this sweet Siamese cat wandering near the park. She's safe now.</p>
+<p class="text-xs text-gray-500 dark:text-gray-500">Finder: Michael</p>
+</div>
+<a class="inline-block mt-2 text-sm font-semibold text-primary hover:underline" href="#">View Details</a>
+</div>
+</div>
+<div class="bg-white dark:bg-card-dark rounded-xl shadow-sm overflow-hidden group">
+<div class="relative">
+<div class="w-full h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAbh8UsBw94mLg1L62prouylVA68y-ekjb9wyGOt0sAg9yL_ba_2qXS_uhu-LHmlRWRLcNUdyFJTTdM_0aP0eiF8eopY-XIBhCrbQTu7PJC4JYZazpQ0y4aWE1wJib5wVuQj0F46J7B_-azFFyPVkhKOCIXKeFwFFHz8vtGBJapC-d3Vc_jK-ETiXvfpdE8km2eUKm1qPA43OvZZUtMCJNm1ozhuPrQwuFLQpPi9vM4pLEuhuvXKvCVJ0THsP737zRASGtBKobOJKo");'></div>
+<div class="absolute top-3 left-3 bg-red-500/80 text-white text-xs font-bold px-2 py-1 rounded-full">Lost</div>
+</div>
+<div class="p-4 space-y-3">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Charlie</h3>
+<div class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<p><span class="font-semibold">Type:</span> Dog, Labrador</p>
+<p><span class="font-semibold">Last Seen:</span> 789 Maple Dr, 07/05/2024</p>
+<p class="truncate">Charlie is a very energetic black lab. He slipped his collar.</p>
+<p class="text-xs text-gray-500 dark:text-gray-500">Owner: Emily</p>
+</div>
+<a class="inline-block mt-2 text-sm font-semibold text-primary hover:underline" href="#">View Details</a>
+</div>
+</div>
+<div class="bg-white dark:bg-card-dark rounded-xl shadow-sm overflow-hidden group">
+<div class="relative">
+<div class="w-full h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWz7a0qWf_4UpwhajQbSGLD4zDC6NVHgSbwx1s1IBy1e03ssfvtE4Kt2KfIy6D4gRwgOvZk1N418ckczUMDFHw67FLNCOQ4k4_IoF7xxWm-128djNfRUxUbY4bhycyAYDanHock7q05ymMGqidEQgHsY1BSAVeA_S9DAeRRyz_2qdBtQeudt4CE6uN3dbDq_FSF3wFpSLubNzaI79sjTDmoujQ9MH3IEH6rqtCc4lsav3Wb2U9WmUsWcIYRXBYoKRkduPxtigkJIY");'></div>
+<div class="absolute top-3 left-3 bg-gray-500/80 text-white text-xs font-bold px-2 py-1 rounded-full">Found</div>
+</div>
+<div class="p-4 space-y-3">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Lucy</h3>
+<div class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<p><span class="font-semibold">Type:</span> Dog, Poodle</p>
+<p><span class="font-semibold">Found At:</span> 101 Elm St, 07/01/2024</p>
+<p class="truncate">Found a small white poodle without a tag. She's very friendly.</p>
+<p class="text-xs text-gray-500 dark:text-gray-500">Finder: David</p>
+</div>
+<a class="inline-block mt-2 text-sm font-semibold text-primary hover:underline" href="#">View Details</a>
+</div>
+</div>
+<div class="bg-white dark:bg-card-dark rounded-xl shadow-sm overflow-hidden group">
+<div class="relative">
+<div class="w-full h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBVS5MyKlSw50Hr-G3c_F2FDSulc4f2dJbAJV_NHD6X9zegITvUaAoUDgr9h2WkwTziXoh9KqSuXaFgGLgYmFOxRn4vg9oljBQz3RGa4ntrSF1vy3-i6uZGSWYG4LkQgekig8hu1aAfVlybMeLgXl63cEIGGXnGkrvJFBxSiKC4PL6svaULKa4rb-68u4aVQjShnKdNGbV4pXEChZ2tauq6SUrD15vbjE3dM5lOOnvsY6v1TMWI0Wjb0zn-gD2R_Br7vOyL_Pw5CWs");'></div>
+<div class="absolute top-3 left-3 bg-red-500/80 text-white text-xs font-bold px-2 py-1 rounded-full">Lost</div>
+</div>
+<div class="p-4 space-y-3">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Rocky</h3>
+<div class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<p><span class="font-semibold">Type:</span> Dog, Beagle</p>
+<p><span class="font-semibold">Last Seen:</span> 222 Cedar Ln, 06/25/2024</p>
+<p class="truncate">Rocky is a tri-color beagle. He loves to follow his nose.</p>
+<p class="text-xs text-gray-500 dark:text-gray-500">Owner: Jessica</p>
+</div>
+<a class="inline-block mt-2 text-sm font-semibold text-primary hover:underline" href="#">View Details</a>
+</div>
+</div>
+<div class="bg-white dark:bg-card-dark rounded-xl shadow-sm overflow-hidden group">
+<div class="relative">
+<div class="w-full h-48 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDuC3rCBf3rDSnHtQCWg6HsO4hVOa02Rw9fz-6MIsq4wcEnQcqqSQWGCxAo-dYrDLBoEEwSuGSugaM5gjLS7rbIWv1mg1B2-m6P8xvJBgLIF16PVDLmTRoJnS5I-2eDFvZXB22TJNfjDZMbWb871RG09jTrfml0ZGhqqREgn2BEytw83MqR3gO6r9UYaNajoQIQtJF1IPWQ4U5E5AqpM0F51P5gt6H6BViaYimRB4P5aFVt7GgSZGIy7OpLXk7C5T7Er0B-GSg1r7Q");'></div>
+<div class="absolute top-3 left-3 bg-gray-500/80 text-white text-xs font-bold px-2 py-1 rounded-full">Found</div>
+</div>
+<div class="p-4 space-y-3">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Daisy</h3>
+<div class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+<p><span class="font-semibold">Type:</span> Cat, Persian</p>
+<p><span class="font-semibold">Found At:</span> 333 Birch Rd, 06/20/2024</p>
+<p class="truncate">This fluffy Persian cat appeared on my porch. She looks well-cared for.</p>
+<p class="text-xs text-gray-500 dark:text-gray-500">Finder: Daniel</p>
+</div>
+<a class="inline-block mt-2 text-sm font-semibold text-primary hover:underline" href="#">View Details</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

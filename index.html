@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Manrope"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<title>PetPal - Corporate Homepage</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-gray-200/50 bg-background-light/80 backdrop-blur-sm dark:border-gray-800/50 dark:bg-background-dark/80">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-4">
+<svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-xl font-bold tracking-tight text-gray-900 dark:text-white">PetPal</h2>
+</div>
+<nav class="hidden items-center gap-8 lg:flex">
+<a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Shop</a>
+<a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Services</a>
+<a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Pet Care</a>
+<a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">About Us</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden rounded-lg bg-primary/10 px-4 py-2 text-sm font-bold text-primary transition-colors hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30 sm:block">
+              Sign In
+            </button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-gray-200/50 text-gray-700 transition-colors hover:bg-gray-300/50 dark:bg-gray-800/50 dark:text-gray-300 dark:hover:bg-gray-700/50">
+<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<section class="relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="my-16 flex min-h-[500px] flex-col items-start justify-end rounded-xl bg-cover bg-center p-8 shadow-xl md:p-12" style='background-image: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.1)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBU_Syu2tojLexBe4Y9YOcFoWpbdUzytq5zw-jLoQYwmBwzDytdyRrOe2tCkypTIyLLpLHuNn3c-l755YLnaTVlgN0NaZeWidt-marFYG_N-5dlCVr-evspPmdy3qaHvXj8xS_STB2bo2dNxWpcXFKrtGCM5h6fd-VO6k7wg9ynnvYApGeymCidn8VxA0QVKV685jqOpiTnZByFcx-IZXQJqbG7dqEm6__uzrohuGvknxP-p7GVAsA6tPONAH4zIQ5B5s4RJ128d8c");'>
+<div class="max-w-2xl text-left">
+<h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">Your Pet's Happiness Starts Here</h1>
+<p class="mt-4 text-lg text-white/90">
+                  Discover a wide range of products and services designed to keep your furry, scaly, or feathered friends happy and healthy.
+                </p>
+<div class="mt-8 flex flex-wrap gap-4">
+<button class="rounded-lg bg-primary px-6 py-3 text-base font-bold text-white shadow-lg transition hover:brightness-110">Shop Now</button>
+<button class="rounded-lg bg-background-light px-6 py-3 text-base font-bold text-gray-800 shadow-lg transition hover:bg-gray-200 dark:bg-background-dark dark:text-white dark:hover:bg-gray-800">
+                    Explore Services
+                  </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<h2 class="mb-8 text-center text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Trusted Brands</h2>
+<div class="flex items-center justify-center gap-8 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="h-24 w-40 flex-shrink-0 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCgx4jVkJXN9yfxdQv9q1elJhYxKnqndYYRP1VJdvPojibp0weTMcbqpvlDxF96CxtlFOsI3ZL5g4Z3_PpKe5ffyRnZtscjCFUOJGv8OUkzvcr31sWc-CEwJG16bsU8uRC8lEfdNHUR4-szAbOqi5R2GkKcCMz3Iw8KWnmBb2mgbGhlYcJgrC5lMMIWluV2y-M3wCE8IGys0AmjUP122mhIgzFLQQGpULKunTphxhbct9Vb9IArfbkCEn6B1-4nlnFAG0tB_ltMles");'></div>
+<div class="h-24 w-40 flex-shrink-0 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC2lkVFLjN2TwBYY8GDA6Rv6WIZJSRA_dONEK9EmJpTY2wLcTRs4dgo8PL_sUXe-fIv5CyM8vxpz-7LwAK16jNtRgB1swT7A7zgYqnOgy_jOV2xSTNv9MUKo1EcCCF0Yw5TA_IqikHdSfgb1gcSWDGMy-9rZJYvXbYNqdo1WgH76ZLdBZYE7tJym-DCrskSAt-qydlrpymirRcdZ59jdehgKjlamXa1kj50YbL1kjwW3C1os8pmKkSpxXFFeQ7b-MUrDSRFVGzqGV8");'></div>
+<div class="h-24 w-40 flex-shrink-0 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBVZYS_vcQHEYXc9WU09dKl4VDFCtLypkZ_Iv4fkVqDVi_4ScIV2iqRLCFxOhO4SiOp_BGCjarLn_PQjngkQc5uteac-zKA6c8AazrEMSfDZOSu6f69ArA-3QdBLfuP-_GLl-NlGfQPgPXGP-UR2mmpSPDWY3z2Ldykc9IRofaHHzll1KhL1MsPrQlRqkX0-sb4tX3BifJk52fo6kFP7zOLLzvYr72wfj7xQS9Up8B9rqrJQafPTG3wJEJm3SSrhM14mPgIoJIms48");'></div>
+<div class="h-24 w-40 flex-shrink-0 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCa2r8Mk3IQJlHm1CpfMZaXZHOYuBt9_nwOpx6ZY8X-31b9zcZHYjAw8JK9hpdjJjr9K67VG6Gb3wx92ZdMPWiuvff20h9ph06wOqab0f5u7zu7wU1Z5mlRbqGIp7eXxnkyEpFCjn53yGxB6KFMMFY4p_MUTxez-VczqwtG8GeprH9ymDOEEA_ElzgFjw1pCXNeYG1f1hfGVhy1kWpQIeDUkOiLnT4cmcXYc__xnu-tDq7L2oR4xCgDCLCzApqTCYB7yilwL1xEt9k");'></div>
+<div class="h-24 w-40 flex-shrink-0 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbAr3MHaZ2QR29p5Hy4G6CLNrs6fGRS89j2aHVi_e3HFLR_kS2c64JPJKIajemNzCyxAy1scAQEYNM7GH8p8MppRVaFC1ZNRu-dme1YO8e-UU07cnnD_htIsxMyN0H0aO6JNOK9opwFPsp1ARWgtuwVZvLxz5bCSE0yED29ZiXnvA0QEbbNy1R1gkojS3vfYir8p4R0ru7S0vddcmFbgoYhwUz3utCjAZ3TBtYcQdfK7nMsrX5E7ZwQifMsDZVVbnJPz--Vw3CNzQ");'></div>
+</div>
+</div>
+</section>
+<section class="bg-gray-50 py-16 dark:bg-gray-900/50 sm:py-24">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<h2 class="mb-12 text-center text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Popular Categories</h2>
+<div class="grid grid-cols-2 gap-6 sm:grid-cols-3 md:grid-cols-6">
+<a class="group flex flex-col items-center gap-3" href="#">
+<div class="aspect-square w-full rounded-full bg-cover bg-center transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFxgOgb0UZL-jz8mxG1eD8GjfcR0zPs5E6ovgFN7A2ccysYyty1ozj3esBtC-WH0FzKVSN97LcNoPeAwIvUIRjyKXf8rXcEtwmSzOQwIihlYU85Ztvr0CYAz89glHeFf2MsKOARVu2rGBcLI451XAi9KzLqWFvZTffTlEyr8Dh47G9pgfPoyUuW8c53qOUKiIRbdShb4XuiWSnOUvAoUPQ9PjhtfcouzQU3k0Vu29jkKG_2XlOQadmu0yAWFcLMDrhgwV5sWtNZ8w");'></div>
+<p class="font-semibold text-gray-800 dark:text-gray-200">Dog Food</p>
+</a>
+<a class="group flex flex-col items-center gap-3" href="#">
+<div class="aspect-square w-full rounded-full bg-cover bg-center transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCTFj_k-LBjlqS2X0vC7miFnTEh9KdkEyY3BHAjS2S71tvlz8AuYhwa8hEmawL9Jknu1zbqhOt06jb1eosmCURvSnAI80KsA-dJpXNAw2eKqoVUpakhhUV-aiJinVbL9ZjJxeafh6u7G_gNNgDmzU30bzWqL2SZxke0Xw9AizCbZYFJAXMtHHX4-FqI2q6jF2IY-Y4X_k-mFreLRqt_gu8zfZeAvxiGZtaWKWGguxIfMv1GAIIUCLePVLmcNM36Ti5j1XyFfjVji58");'></div>
+<p class="font-semibold text-gray-800 dark:text-gray-200">Cat Food</p>
+</a>
+<a class="group flex flex-col items-center gap-3" href="#">
+<div class="aspect-square w-full rounded-full bg-cover bg-center transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvkjGdy1a1ghK67vJkfxkP3oWmBif4vjjb1m5Nx4R9Hu300C3cXHVLBAEUE0Y937ZUNDtLoa9KwZt3mbiGryhR-aIk7jPYOfd8G_LUad2sfJY1dx0amnoiEQ_omAb4Z-zLHvQfZWm_JXVK_AyHiLYlhBUUrdkx-JXmNMyCNvIwLt48hGJPBgBhpxiVsyhHV8PK73_VLgb5dlnbmpwR8g5wFj2qY9ST4dH0taJ-Y-imsxkx_aTZ8670pq_a2JsQOQ8u2ozNw-yAmFA");'></div>
+<p class="font-semibold text-gray-800 dark:text-gray-200">Toys</p>
+</a>
+<a class="group flex flex-col items-center gap-3" href="#">
+<div class="aspect-square w-full rounded-full bg-cover bg-center transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCyDH27LIEfamO6wzxgok9KEbUi2apJIaB2ThWut8jvJVVGRCoayo9NoYorL-leLNGKj1hCOZ2E1OOI2tyz06ShA1ZXQgeFowGWENuYQiMDddMsOfFablCwcbeT4V9RpShimd7p_JA9vkF9ogrdEQrR6AqRN2WScVtpYT8lF7wFFlDfA-CGUphmhvHzrVglo-t79BLFUYcux_th6i9A_k7L-Ltsgy5iyd57reyosOtyJkGJHfmSV9S2c18nx-pLa4qZ7LNcGi8Yjag");'></div>
+<p class="font-semibold text-gray-800 dark:text-gray-200">Grooming</p>
+</a>
+<a class="group flex flex-col items-center gap-3" href="#">
+<div class="aspect-square w-full rounded-full bg-cover bg-center transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDG0Gx-AyeU_aGWFTj9Ikj2i0qDxsGzQ3J4YKNoCXMaXMapM6i2Gl3GUcCFYMKk1C22bsbAdA7bkPMzJeevvLx93c9Z_M2ZuiQ8CaRT0RNqPOjUG3padp7grtwgk9H4M_Q3ssnKhf8IaJiMOA8m77zI4RgPeEp5tJBjaEqRDNpWWFRcy329JB3ZK5VhQJ4EVUpE-XZFJtK_5OQ30PUUfsd024-51qTcEBsnVLVE12Dax6N3HNOizCaFt2hleFasZAwXTI8lbl_tBWg");'></div>
+<p class="font-semibold text-gray-800 dark:text-gray-200">Health &amp; Wellness</p>
+</a>
+<a class="group flex flex-col items-center gap-3" href="#">
+<div class="aspect-square w-full rounded-full bg-cover bg-center transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCqSgI3HEThIqotUoSq0jDab9RiChYH1hhVyHxiI4Z2pAeoUf0IaNRNZV8q97S9Ma0E4qgoXZ8R5iKmg0DtVl9m_FQUAx9BoOcNtLZswEShk2MTW0MX7KF6t-smTEwijNfrMHPgYv6fUvwMzTf6cqzoWCS_ZGlbC9jP2A5vaTXvmS2_TbMFElP5Vu_w46UH2DGtCI9N3sLg2VEcBKr-kPWnwRf3lAVShKn5f8SDkc194ujjV6hrcfr5CENGpWUKgWK_J5GRQ5aTeE8");'></div>
+<p class="font-semibold text-gray-800 dark:text-gray-200">Accessories</p>
+</a>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<h2 class="mb-12 text-center text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Featured Products</h2>
+<div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+<div class="group flex flex-col gap-4">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5zX_uRU-fU3Q4EbZuHWMHSDOwO5lKJXGTxzaZ6L5X7l3TkEPHtepprvfz2ck5PzCQrctt85bZ18-a4jcyiwyxshdLyFIYS0xsTf2V_lVBfCcXZm9wy-6weWdr0mmDrC4hnQGTbjQWuB9jztNLbAwOHdZ6WIl36C7GuZlKJFVIK1ndHSP8Ambg3PW3kIJ-aludFYH9s9g1G-2ClU9FBZB08fX6Y-tQntq3JaoGukBmIEeSd6u3fDZ18qpj9AnxBbuc3ocIW_5GBcw");'></div>
+<div>
+<p class="font-semibold text-gray-900 group-hover:text-primary dark:text-white dark:group-hover:text-primary">Premium Dog Food</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">High-quality nutrition for your dog</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD47hvCBAy1Xp1s11OhZyw4rXOfugXyGxoLwglSXBNJlRFs-USbzr8wLqNEwvtlThjOwQtMRJtPUYCKdbotRmIr2K9ZTALVeD0ka6J_DY7lKzKIhURoZ0qVM0U7AYONYkFpUkgyaB6vR0AxgEusbVR3TLn2kRGMBjyLdxuQ4U8_LZOhBcaEraYp61ninhI50PrImM8emdsYs0PQR-lQNnbTQSyeihZmxR0Q9Ny6qSN3eo8EQ7c3wu6-fZpuT_sMGHWpVj8nP8HD1JQ");'></div>
+<div>
+<p class="font-semibold text-gray-900 group-hover:text-primary dark:text-white dark:group-hover:text-primary">Gourmet Cat Food</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Delicious and nutritious cat food</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6QNOAJdYXgVevtuFJMwBGiTzoB-_AY6rMVGWm-OW7atNrm3c4zzZjmAhROAtyuwYaquDM5kmyLbqWt2oaKUmRmI88qbDnxyDSuJ928jMWKc4wAhC52k4T8PqwaRfUdnS6e0rbA-IA0qpnjhL1HOoGyHTX1By1SfHC1eF0jO3iuvuD2lPVCtHQJeTe1mrBPBbQSyrAxgTbvszl7s2YmqArxdHl7ZlmZyDkTFoLHskQ2Xjy_zBwNinRYIKhKJMsbsJH6iKeCYl0qAs");'></div>
+<div>
+<p class="font-semibold text-gray-900 group-hover:text-primary dark:text-white dark:group-hover:text-primary">Interactive Dog Toy</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Engaging toy for active dogs</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCax53tCuD5shd3nfA1v12UGB4YZtWpDX-sZMibAgukZ2Ftjm5KkSk73SgRKy41bWZk3xg_uorSPk714NO1Xce8NypCisNH_8xuGyUz7j4cZUYJid2APEvI50eBOA69M6ozUew8um5_2lIR8H9En8zwGFhX1uz77CPMPqUdM1CajeYwNj68miPnxLCf92AMk6GXiBGrah8SrT_OoWPI-dw9CHUCBQD6vxuTQl55WBUuzsuxDB-skcXXoxpZFEmd_buS36SKGFQ3Q9U");'></div>
+<div>
+<p class="font-semibold text-gray-900 group-hover:text-primary dark:text-white dark:group-hover:text-primary">Luxury Grooming Kit</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Pamper your pet with this kit</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-gray-50 py-16 dark:bg-gray-900/50 sm:py-24">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<h2 class="mb-12 text-center text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Our Services</h2>
+<div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+<div class="group flex flex-col gap-4">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBl1OfXwqNPmVk9aGmAU7X_jN9eX09kisJg4PZxQmEojBcRXSBuyf-cSuH1mty3Qzk0pZX89B10jcEWyD_2XeTDRJ31jRhY4hQSOfcYreYC_Jq1OjQV9yqpUeC4J9r0fDkBlk6hS921TIiF-a4gMI_20W-VgBvPWkCO_5UZkl7j-F7t_TaNdMWIi5ktkJ6gW1D8JAeWtJC8PQZoipZXCM1S46pGvPGl45vCztk_2g7qZAVySM63j9tWE7d1xmAhPqdlci3POhpkssc");'></div>
+<div>
+<p class="font-semibold text-gray-900 group-hover:text-primary dark:text-white dark:group-hover:text-primary">Grooming</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Professional grooming services</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhzpPxfq7xsyXFfwG_8ItzRTwHGFUF-ezq2WyTkuYeuEUZ4ChKj0OcLMTFzIB42BM7MPSRIqZRl_hkmlLtPmYdOBLbXgIwobyOyVdngsluyeTFG2NyaonBFkqTxNZ49UQUUMTuERmm28e7cWVcI_ppwNPoKiYmot1W380CLb-Y66pdgSvAqVkmfJLR9f7Lx32liDfiBuichgJZot7aczTTGTYwYK9OirdrMnqjWkRHLdfI-0TvuYIsxoQHUz8Zddl7pjPUDM134OY");'></div>
+<div>
+<p class="font-semibold text-gray-900 group-hover:text-primary dark:text-white dark:group-hover:text-primary">Training</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Expert training programs</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAhlRena50M65911FpZ8NX47oW-hSieio1LUUZqubvy2xDfXA4uirc3VY1Ch1F_Yl_1JJpMtcwnTqROGb2EpLWGPaaDNPvC3ISI2WPPPLpADBWjnlixeO9y7qCyxXmcneFkSH5NVluydYM8w_ZgxmnXWN5mTiwDjB4guXtH23wdRQUrncJX2FXJ8yICKjxz_LIqxLNwlTnsYDnP_EvjdV3UWrxt-YP5fGzwxuWYQ8j5Qqvrq_x9w1l0zOWvqRGsmTcOfGdT3iIBDEg");'></div>
+<div>
+<p class="font-semibold text-gray-900 group-hover:text-primary dark:text-white dark:group-hover:text-primary">Veterinary Care</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Comprehensive veterinary care</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCEsLziW7-sGQRO1vRlKZnrgnu583UuHKzJC60aus3NYjEt5kq6SBQfsLxLQY_cP5ogLgBGrF4Kejw6xJzQCabuFfI-mfglHVeROPrboeh9xXrZ1Em3NVcbe422zXfGLtFPvKzyqLHkQiMvSUqDoI9w42croPJ3o4ISwKgt-6MO5E8yfe8HLlgVhOOMKkx74fh2PLz8DJmqfoI_lcL_pES3jhBJHo0s9y3zAhA1VL2ZQO7820MbyuFsSuz3gJtO9PE8Dt6yUiX36ps");'></div>
+<div>
+<p class="font-semibold text-gray-900 group-hover:text-primary dark:text-white dark:group-hover:text-primary">Pet Sitting</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Reliable pet sitting services</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24">
+<div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
+<h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-4xl">Stay Connected</h2>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-400">Sign up for our newsletter to receive exclusive offers, pet care tips, and more.</p>
+<form class="mt-8 sm:flex sm:justify-center">
+<label class="sr-only" for="email-address">Email address</label>
+<input autocomplete="email" class="w-full rounded-lg border-gray-300 bg-white px-5 py-3 placeholder-gray-500 shadow-sm focus:border-primary focus:ring-primary dark:border-gray-700 dark:bg-gray-800 dark:text-white dark:placeholder-gray-400 sm:max-w-xs" id="email-address" name="email" placeholder="Enter your email" required="" type="email"/>
+<div class="mt-3 rounded-lg shadow sm:ml-3 sm:mt-0 sm:flex-shrink-0">
+<button class="flex w-full items-center justify-center rounded-lg bg-primary px-5 py-3 text-base font-medium text-white transition hover:brightness-110" type="submit">
+                  Subscribe
+                </button>
+</div>
+</form>
+</div>
+</section>
+</main>
+<footer class="bg-gray-50 dark:bg-gray-900/50">
+<div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="text-sm text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">Contact Us</a>
+<a class="text-sm text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">FAQ</a>
+<a class="text-sm text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-sm text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">Terms of Service</a>
+</div>
+<div class="mt-8 flex justify-center space-x-6">
+<a class="text-gray-400 hover:text-primary dark:text-gray-500 dark:hover:text-primary" href="#">
+<span class="sr-only">Facebook</span>
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+<path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path>
+</svg>
+</a>
+<a class="text-gray-400 hover:text-primary dark:text-gray-500 dark:hover:text-primary" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+<path clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.36 4.968c.28.01.517.022.753.034.482.023.83.054 1.107.115.35.08.62.204.857.44.237.237.36.508.44.858.06.276.092.624.114 1.106.012.237.024.473.034.753.01.272.016.36.016.966 0 .605-.005.694-.016.966-.01.28-.022.517-.034.753-.023.482-.054.83-.114 1.106a2.09 2.09 0 01-.44.858 2.09 2.09 0 01-.857.44c-.277.06-.625.092-1.107.114-.236.012-.473.024-.753.034-.272.01-.36.016-.966.016-.605 0-.694-.005-.966-.016-.28-.01-.517-.022-.753-.034a3.91 3.91 0 01-1.107-.114 2.09 2.09 0 01-.857-.44 2.09 2.09 0 01-.44-.858 3.91 3.91 0 01-.114-1.106c-.012-.236-.024-.473-.034-.753-.01-.272-.016-.36-.016-.966s.005-.694.016-.966c.01-.28.022-.517.034-.753.023-.482.054-.83.114-1.106.08-.35.203-.62.44-.858.237-.237.508-.36.857-.44.276-.06.624-.092 1.107-.114.237-.012.473-.024.753-.034.272-.01.36-.016.966-.016.605 0 .694.005.966.016zM12 7.25a4.75 4.75 0 100 9.5 4.75 4.75 0 000-9.5zm0 7.5a2.75 2.75 0 110-5.5 2.75 2.75 0 010 5.5zm4.838-8.438a1.125 1.125 0 10-2.25 0 1.125 1.125 0 002.25 0z" fill-rule="evenodd"></path>
+</svg>
+</a>
+<a class="text-gray-400 hover:text-primary dark:text-gray-500 dark:hover:text-primary" href="#">
+<span class="sr-only">Twitter</span>
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+<path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path>
+</svg>
+</a>
+</div>
+<p class="mt-8 text-center text-sm text-gray-400 dark:text-gray-500">© 2024 PetPal. All rights reserved.</p>
+</div>
+</footer>
+</div>
+
+</body></html>

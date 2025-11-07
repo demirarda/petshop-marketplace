@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Public+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#DC2626", // Red
+            "background-light": "#F9FAFB", // Lighter Gray
+            "background-dark": "#1F2937", // Darker Gray
+            "card-light": "#FFFFFF", // White
+            "card-dark": "#374151", // Gray
+            "text-light": "#111827", // Dark Gray
+            "text-dark": "#F9FAFB", // Light Gray
+            "accent-light": "#F87171", // Light Red
+            "accent-dark": "#B91C1C" // Dark Red
+          },
+          fontFamily: {
+            display: ["Public Sans"],
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px"
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex min-h-screen">
+<aside class="fixed flex h-full w-64 flex-col bg-red-700 text-white">
+<div class="border-b border-white/20 p-6 text-center">
+<h1 class="text-xl font-bold">PetPal Admin</h1>
+</div>
+<nav class="flex-grow space-y-2 p-4">
+<a class="flex items-center gap-3 rounded bg-red-800/50 px-3 py-2 text-sm font-medium" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,115.55V208a16,16,0,0,1-16,16H168a16,16,0,0,1-16-16V168a8,8,0,0,0-8-8H112a8,8,0,0,0-8,8v40a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V115.55a16,16,0,0,1,5.17-11.78l80-75.48.11-.11a16,16,0,0,1,21.53,0,1.14,1.14,0,0,0,.11.11l80,75.48A16,16,0,0,1,224,115.55Z"></path>
+</svg>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"></path>
+</svg>
+<span>Users</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M223.68,66.15,135.68,18a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32l80.34,44-29.77,16.3-80.35-44ZM128,120,47.66,76l33.9-18.56,80.34,44ZM40,90l80,43.78v85.79L40,175.82Zm176,85.78h0l-80,43.79V133.82l32-17.51V152a8,8,0,0,0,16,0V107.55L216,90v85.77Z"></path>
+</svg>
+<span>Products</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M72,104a8,8,0,0,1,8-8h96a8,8,0,0,1,0,16H80A8,8,0,0,1,72,104Zm8,40h96a8,8,0,0,0,0-16H80a8,8,0,0,0,0,16ZM232,56V208a8,8,0,0,1-11.58,7.15L192,200.94l-28.42,14.21a8,8,0,0,1-7.16,0L128,200.94,99.58,215.15a8,8,0,0,1-7.16,0L64,200.94,35.58,215.15A8,8,0,0,1,24,208V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56Zm-16,0H40V195.06l20.42-10.22a8,8,0,0,1,7.16,0L96,199.06l28.42-14.22a8,8,0,0,1,7.16,0L160,199.06l28.42-14.22a8,8,0,0,1,7.16,0L216,195.06Z"></path>
+</svg>
+<span>Orders</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96v16a40,40,0,0,0,16,32v64a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V144a40,40,0,0,0,16-32ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-48,0v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm-8-72a24,24,0,0,1-24-24v-8h48v8A24,24,0,0,1,192,136Z"></path>
+</svg>
+<span>Vendors</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"></path>
+</svg>
+<span>Vets</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H128a8,8,0,0,1,0-16h88A8,8,0,0,1,224,128ZM128,72h88a8,8,0,0,0,0-16H128a8,8,0,0,0,0,16Zm88,112H128a8,8,0,0,0,0,16h88a8,8,0,0,0,0-16ZM82.34,42.34,56,68.69,45.66,58.34A8,8,0,0,0,34.34,69.66l16,16a8,8,0,0,0,11.32,0l32-32A8,8,0,0,0,82.34,42.34Zm0,64L56,132.69,45.66,122.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Zm0,64L56,196.69,45.66,186.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Z"></path>
+</svg>
+<span>Audit Logs</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M218.83,103.77l-80-75.48a1.14,1.14,0,0,1-.11-.11,16,16,0,0,0-21.53,0l-.11.11L37.17,103.77A16,16,0,0,0,32,115.55V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V160h32v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V115.55A16,16,0,0,0,218.83,103.77ZM208,208H160V160a16,16,0,0,0-16-16H112a16,16,0,0,0-16,16v48H48V115.55l.11-.1L128,40l79.9,75.43.11.1Z"></path>
+</svg>
+<span>Homepage</span>
+</a>
+</nav>
+<div class="border-t border-white/20 p-4">
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
+</svg>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<main class="ml-64 flex-1 p-8">
+<header class="mb-8 flex items-center justify-between">
+<div>
+<h2 class="text-3xl font-bold text-text-light dark:text-text-dark">Admin Dashboard</h2>
+<p class="text-gray-500 dark:text-gray-400">Welcome back, Admin! You're doing great!</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="h-3 w-3 rounded-full bg-green-500"></div>
+<span class="text-sm font-medium text-gray-600 dark:text-gray-300">Live</span>
+</div>
+</header>
+<div class="mb-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<div class="rounded-lg bg-card-light p-6 shadow-md dark:bg-card-dark dark:shadow-lg">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Total Users</p>
+<p class="text-3xl font-bold text-text-light dark:text-text-dark">1,234</p>
+<p class="text-sm font-medium text-green-500">+10%</p>
+</div>
+<div class="rounded-lg bg-card-light p-6 shadow-md dark:bg-card-dark dark:shadow-lg">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Products</p>
+<p class="text-3xl font-bold text-text-light dark:text-text-dark">567</p>
+<p class="text-sm font-medium text-green-500">+5%</p>
+</div>
+<div class="rounded-lg bg-card-light p-6 shadow-md dark:bg-card-dark dark:shadow-lg">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Orders</p>
+<p class="text-3xl font-bold text-text-light dark:text-text-dark">890</p>
+<p class="text-sm font-medium text-green-500">+8%</p>
+</div>
+<div class="rounded-lg bg-card-light p-6 shadow-md dark:bg-card-dark dark:shadow-lg">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Vendors</p>
+<p class="text-3xl font-bold text-text-light dark:text-text-dark">123</p>
+<p class="text-sm font-medium text-green-500">+3%</p>
+</div>
+<div class="rounded-lg bg-card-light p-6 shadow-md dark:bg-card-dark dark:shadow-lg">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Vets</p>
+<p class="text-3xl font-bold text-text-light dark:text-text-dark">456</p>
+<p class="text-sm font-medium text-green-500">+7%</p>
+</div>
+<div class="rounded-lg bg-card-light p-6 shadow-md dark:bg-card-dark dark:shadow-lg">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Lost Posts</p>
+<p class="text-3xl font-bold text-text-light dark:text-text-dark">789</p>
+<p class="text-sm font-medium text-green-500">+2%</p>
+</div>
+<div class="rounded-lg bg-card-light p-6 shadow-md dark:bg-card-dark dark:shadow-lg">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Breeding Posts</p>
+<p class="text-3xl font-bold text-text-light dark:text-text-dark">101</p>
+<p class="text-sm font-medium text-green-500">+4%</p>
+</div>
+<div class="rounded-lg bg-card-light p-6 shadow-md dark:bg-card-dark dark:shadow-lg">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Recent Orders</p>
+<p class="text-3xl font-bold text-text-light dark:text-text-dark">234</p>
+<p class="text-sm font-medium text-green-500">+6%</p>
+</div>
+</div>
+<div class="mb-8">
+<h3 class="mb-4 text-xl font-bold text-text-light dark:text-text-dark">Pending Approvals</h3>
+<div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+<div class="flex items-center gap-4 rounded-lg bg-card-light p-4 shadow-md dark:bg-card-dark dark:shadow-lg">
+<div class="h-24 w-24 flex-shrink-0 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBYpUn5ROTzOZVTNq_Y2IoncBZ4Z4RJm-JmbCwIj4x3GyXZ9Nn5Fa8bOliqvW4dp3PV7YrhE9gGBJSWQ9lYVr93koXt3HAvvgox78ZDQQ3mexbSbuVt5P-jh4LvjBb4Q99VTno2VTJ_KZcngqu6nztMwYIQCMkLR8f8mw8h_JYPptMJd2VDzIFpTADWLMwXUAyOX3OEp-e6AAdOCGVolDuK63mPy76hYD3hdjdN2Xy6Pf8Q0FpSQPdH8GQ1WMoe9XruKOfnM27e8Mc");'></div>
+<div class="flex-grow">
+<p class="font-bold text-text-light dark:text-text-dark">Vendor Applications</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">12 pending</p>
+<button class="mt-2 rounded bg-primary px-3 py-1 text-xs font-medium text-white hover:bg-accent-dark">View</button>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-card-light p-4 shadow-md dark:bg-card-dark dark:shadow-lg">
+<div class="h-24 w-24 flex-shrink-0 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDl2TxOC1TcqZfK3LwYvp1nnqyYJCY-tuz6qznfAmLAvpLBWMNyXThExvzIF3SyIrpdYzuG0PJCbElRFtttRXq29KHeoTSprmqh1qgh9ZtLfBA0Uiqxo5kBpvxzN4KPIs_9oPVR8Q9pQ4Or8jydVI33QI-OFjD1uH3iMUKfY-Y0kbMNqjkVRo4eT1rGWyg51zOKFzrA9QcOYwWD-mjh6udfl_xqlgq1Dhrj2HRNY1z_ugkRsJZ6DGYbvB6c_HNHEflKxkFv8ykc6bk");'></div>
+<div class="flex-grow">
+<p class="font-bold text-text-light dark:text-text-dark">Vet Applications</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">5 pending</p>
+<button class="mt-2 rounded bg-primary px-3 py-1 text-xs font-medium text-white hover:bg-accent-dark">View</button>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-card-light p-4 shadow-md dark:bg-card-dark dark:shadow-lg">
+<div class="h-24 w-24 flex-shrink-0 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6nGrjBJa5-sgXB3rhhT5cSiJ7D9cVvsD7FdHLZ12noGSJ0j4Rdx_JVrPvnSlQ0m9Wz2Q88M_IDUQ6AHU5GqFq_UEYuI2CCKGdSr3ITjhKQxrG5mwu4IPUOEet1g4V7p7BHwab8Ub2n4Qgo2ZJT6A7oFTsuHgSz1hJaZ0M8yWKRD6rRf34aH9EL8uhR1DYtF2Ir6TboFVUe66fiVuevH68XBJ_rAkeTQKKCRyucblnnDpJfbaEloypF5CpcquBHJErJKAs7AT2T9M");'></div>
+<div class="flex-grow">
+<p class="font-bold text-text-light dark:text-text-dark">Review Approvals</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">20 pending</p>
+<button class="mt-2 rounded bg-primary px-3 py-1 text-xs font-medium text-white hover:bg-accent-dark">View</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-8">
+<h3 class="mb-4 text-xl font-bold text-text-light dark:text-text-dark">Order Management</h3>
+<div class="overflow-x-auto rounded-lg bg-card-light shadow-md dark:bg-card-dark dark:shadow-lg">
+<table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
+<thead class="bg-gray-100 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-400">
+<tr>
+<th class="px-6 py-3" scope="col">Order ID</th>
+<th class="px-6 py-3" scope="col">Customer</th>
+<th class="px-6 py-3" scope="col">Date</th>
+<th class="px-6 py-3" scope="col">Status</th>
+<th class="px-6 py-3" scope="col">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b bg-white dark:border-gray-700 dark:bg-card-dark">
+<td class="px-6 py-4 font-medium text-text-light dark:text-text-dark">#12345</td>
+<td class="px-6 py-4">Sophia Clark</td>
+<td class="px-6 py-4">2024-07-26</td>
+<td class="px-6 py-4"><span class="rounded-full bg-yellow-100 px-2 py-1 text-xs font-medium text-yellow-800 dark:bg-yellow-900 dark:text-yellow-300">Shipped</span></td>
+<td class="px-6 py-4">$150</td>
+</tr>
+<tr class="border-b bg-white dark:border-gray-700 dark:bg-card-dark">
+<td class="px-6 py-4 font-medium text-text-light dark:text-text-dark">#12346</td>
+<td class="px-6 py-4">Liam Carter</td>
+<td class="px-6 py-4">2024-07-25</td>
+<td class="px-6 py-4"><span class="rounded-full bg-green-100 px-2 py-1 text-xs font-medium text-green-800 dark:bg-green-900 dark:text-green-300">Delivered</span></td>
+<td class="px-6 py-4">$200</td>
+</tr>
+<tr class="border-b bg-white dark:border-gray-700 dark:bg-card-dark">
+<td class="px-6 py-4 font-medium text-text-light dark:text-text-dark">#12347</td>
+<td class="px-6 py-4">Olivia Bennett</td>
+<td class="px-6 py-4">2024-07-24</td>
+<td class="px-6 py-4"><span class="rounded-full bg-blue-100 px-2 py-1 text-xs font-medium text-blue-800 dark:bg-blue-900 dark:text-blue-300">Processing</span></td>
+<td class="px-6 py-4">$100</td>
+</tr>
+<tr class="border-b bg-white dark:border-gray-700 dark:bg-card-dark">
+<td class="px-6 py-4 font-medium text-text-light dark:text-text-dark">#12348</td>
+<td class="px-6 py-4">Noah Foster</td>
+<td class="px-6 py-4">2024-07-23</td>
+<td class="px-6 py-4"><span class="rounded-full bg-yellow-100 px-2 py-1 text-xs font-medium text-yellow-800 dark:bg-yellow-900 dark:text-yellow-300">Shipped</span></td>
+<td class="px-6 py-4">$180</td>
+</tr>
+<tr class="bg-white dark:bg-card-dark">
+<td class="px-6 py-4 font-medium text-text-light dark:text-text-dark">#12349</td>
+<td class="px-6 py-4">Ava Harper</td>
+<td class="px-6 py-4">2024-07-22</td>
+<td class="px-6 py-4"><span class="rounded-full bg-green-100 px-2 py-1 text-xs font-medium text-green-800 dark:bg-green-900 dark:text-green-300">Delivered</span></td>
+<td class="px-6 py-4">$220</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+<div class="rounded-lg bg-card-light p-6 shadow-md dark:bg-card-dark dark:shadow-lg lg:col-span-2">
+<h3 class="mb-4 text-lg font-bold text-text-light dark:text-text-dark">Recent Activity</h3>
+<div class="h-64">
+<svg fill="none" height="100%" preserveAspectRatio="none" viewBox="-3 0 478 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H326.769H0V109Z" fill="url(#paint0_linear)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#DC2626" stroke-linecap="round" stroke-width="3"></path>
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear" x1="236" x2="236" y1="1" y2="149">
+<stop stop-color="#DC2626" stop-opacity="0.3"></stop>
+<stop offset="1" stop-color="#DC2626" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+</svg>
+</div>
+</div>
+<div class="rounded-lg bg-card-light p-6 shadow-md dark:bg-card-dark dark:shadow-lg">
+<h3 class="mb-4 text-lg font-bold text-text-light dark:text-text-dark">Latest Activities</h3>
+<ul class="space-y-4">
+<li class="border-l-4 border-primary pl-4">
+<p class="font-medium text-text-light dark:text-text-dark">New user registered</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Ethan Walker - 10:00 AM</p>
+</li>
+<li class="border-l-4 border-primary pl-4">
+<p class="font-medium text-text-light dark:text-text-dark">New order placed</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">#12346 - 03:00 PM</p>
+</li>
+<li class="border-l-4 border-primary pl-4">
+<p class="font-medium text-text-light dark:text-text-dark">Product updated</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Premium Dog Food - 09:00 AM</p>
+</li>
+<li class="border-l-4 border-primary pl-4">
+<p class="font-medium text-text-light dark:text-text-dark">New vendor application</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Pet Supplies Co. - 05:00 PM</p>
+</li>
+</ul>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

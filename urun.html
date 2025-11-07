@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Work+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ef4444", // red-500
+              "background-light": "#ffffff", // white
+              "background-dark": "#1f2937", // gray-800
+            },
+            fontFamily: {
+              display: ["Work Sans"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .range-slider::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 16px;
+        height: 16px;
+        background: #ef4444;cursor: pointer;
+        border-radius: 9999px;
+      }
+      .range-slider::-moz-range-thumb {
+        width: 16px;
+        height: 16px;
+        background: #ef4444;cursor: pointer;
+        border-radius: 9999px;
+      }
+    </style>
+<title>Stitch Design</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="border-b border-gray-200 dark:border-gray-700">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 text-gray-900 dark:text-white" href="#">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-xl font-bold">PetPal</h2>
+</a>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Ana Sayfa</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Hakkımızda</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Üye Ol</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Giriş Yap</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden lg:block">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3">
+<svg class="h-5 w-5 text-gray-400" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</span>
+<input class="w-full rounded border-gray-300 bg-gray-50 py-2 pl-10 pr-4 text-gray-900 focus:border-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700 dark:text-white" placeholder="Search"/>
+</div>
+<button class="rounded p-2 text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32ZM128,206.8C109.74,196.16,32,147.69,32,94A46.06,46.06,0,0,1,78,48c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,147.61,146.24,196.15,128,206.8Z"></path>
+</svg>
+</button>
+<button class="relative rounded p-2 text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main class="mx-auto flex w-full max-w-7xl flex-1 px-4 sm:px-6 lg:px-8 py-8">
+<div class="grid flex-1 grid-cols-1 gap-8 lg:grid-cols-4">
+<aside class="space-y-8 lg:col-span-1">
+<div class="space-y-4">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Kategoriler</h3>
+<div class="space-y-2">
+<label class="flex items-center gap-3"><input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" type="checkbox"/><span>Kedi</span></label>
+<label class="flex items-center gap-3"><input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" type="checkbox"/><span>Köpek</span></label>
+<label class="flex items-center gap-3"><input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" type="checkbox"/><span>Kıyafet</span></label>
+<label class="flex items-center gap-3"><input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" type="checkbox"/><span>Oyuncak</span></label>
+<label class="flex items-center gap-3"><input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" type="checkbox"/><span>Beslenme</span></label>
+</div>
+</div>
+<div class="space-y-4">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Fiyat Aralığı</h3>
+<div class="space-y-4">
+<input class="range-slider w-full h-2 bg-gray-200 dark:bg-gray-700 rounded-lg appearance-none cursor-pointer" max="100" min="0" type="range" value="75"/>
+<div class="flex justify-between text-sm text-gray-600 dark:text-gray-300">
+<span>₺0</span>
+<span>₺100+</span>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Markalar</h3>
+<div class="space-y-2">
+<label class="flex items-center gap-3"><input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" type="checkbox"/><span>PetPal</span></label>
+<label class="flex items-center gap-3"><input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" type="checkbox"/><span>PetLove</span></label>
+<label class="flex items-center gap-3"><input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" type="checkbox"/><span>PetCare</span></label>
+<label class="flex items-center gap-3"><input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" type="checkbox"/><span>PetJoy</span></label>
+<label class="flex items-center gap-3"><input class="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" type="checkbox"/><span>PetBest</span></label>
+</div>
+</div>
+</aside>
+<div class="lg:col-span-3">
+<div class="mb-8">
+<h1 class="text-4xl font-bold text-gray-900 dark:text-white">Ürünler</h1>
+<p class="mt-2 text-gray-500 dark:text-gray-400">Evcil hayvanlarınız için en iyi ürünleri keşfedin.</p>
+</div>
+<div class="mb-6 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<button class="rounded p-2 text-gray-400 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-500 dark:hover:bg-gray-700 dark:hover:text-white">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path>
+</svg>
+</button>
+<button class="rounded bg-gray-100 p-2 text-gray-900 dark:bg-gray-700 dark:text-white">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M200,40H56A16,16,0,0,0,40,56V200a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm0,80H136V56h64ZM120,56v64H56V56ZM56,136h64v64H56Zm144,64H136V136h64v64Z"></path>
+</svg>
+</button>
+</div>
+<button class="flex items-center gap-2 rounded bg-primary px-4 py-2 text-sm font-bold text-white hover:bg-red-600 dark:hover:bg-red-400">
+<span>Sırala</span>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,48,88H208a8,8,0,0,1,5.66,13.66Z"></path>
+</svg>
+</button>
+</div>
+<div class="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4">
+<div class="group relative flex flex-col gap-3">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-800"><img alt="Kedi Mamaları" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG_dKEae6_PCbsABCEqM4prev_veIbv_ZzNKKPsuW1MK7105XLe9mLaOOz5yVinVbwmQujboXgIGECKOS7vKWRp1c86mouzLxyD5gAbU5U7Q_LolBETJ62Zzs4Hog9Y5wMnQ-sFTGs8GLEsrKsa1Evjrx9QwzZ2s83Y_brqVmA1wXeRnPfSqHJ1XhlQ_M4WHSbWZaZAdC41teSGRf7vkAwhIQ0Bsv8eQPFK4dUtsWQnJiUDiNL9THF5nkADZupvPveOp51zCdodhY"/></div>
+<h3 class="text-sm font-medium text-gray-900 dark:text-white">Kedi Mamaları</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Kediler için özel olarak formüle edilmiş mamalar.</p>
+<div class="flex items-center justify-between">
+<p class="text-lg font-bold text-gray-900 dark:text-white">₺25.00</p>
+</div>
+<button class="mt-2 w-full rounded bg-primary/20 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40">Sepete Ekle</button>
+</div>
+<div class="group relative flex flex-col gap-3">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-800"><img alt="Köpek Mamaları" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCgJ5Sl38rWNshMdCpB83lmkzvCNbIPb93kellLW3T6pUuCtjBRNrCyPcQg6J7ouGgWwGmrp1r95Ghw9f7kxqH0Pj93mh3YMj6apnQ68xr8R7CdnzGlgCCxm5uqg2YkCu11oQrGumUjr9x67YozzQ_WWMTbIQrZ2OGw_MY7nI0ObkZyEeCBv467raJoSHxtpu8ESAJfUn1m0FVRc0io0kneoejHJlsERsVE-vhWNJawdYcK0M0dPutm7bsZ9XvK4BzRZc_jMEMHvg"/></div>
+<h3 class="text-sm font-medium text-gray-900 dark:text-white">Köpek Mamaları</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Köpekler için özel olarak formüle edilmiş mamalar.</p>
+<div class="flex items-center justify-between">
+<p class="text-lg font-bold text-gray-900 dark:text-white">₺35.00</p>
+</div>
+<button class="mt-2 w-full rounded bg-primary/20 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40">Sepete Ekle</button>
+</div>
+<div class="group relative flex flex-col gap-3">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-800"><img alt="Kedi Oyuncakları" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkIdQKZxTuL-oaWH5PCCJ5pjzGejLg3yOfHHj3sqJOn52XXqWUqhyjXx0bIT2EZQzRwicgXnDeze8PHkicXXKIWdILTDOtb6HoMBHL8UiMjTkGANJz45-UhO9R2Lebca41IAZCvq1_9C-AnQgR17ZQzrH1fNwOfgSCOKNgEjddm-_Zul4j5mSIpMN5c4kkshYNlhzeAt7ErbmI6umxr11UQwtgVZ5F1Jpfl9pM1iSqpXTulCNPwc_WuarW6tWicIZxCyhacZP2IZY"/></div>
+<h3 class="text-sm font-medium text-gray-900 dark:text-white">Kedi Oyuncakları</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Kedilerin eğlenmesi için çeşitli oyuncaklar.</p>
+<div class="flex items-center justify-between">
+<p class="text-lg font-bold text-gray-900 dark:text-white">₺15.00</p>
+</div>
+<button class="mt-2 w-full rounded bg-primary/20 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40">Sepete Ekle</button>
+</div>
+<div class="group relative flex flex-col gap-3">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-800"><img alt="Köpek Oyuncakları" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS7Biav_fzidqxylwNjBNuksRW8pF2yoHcVVUHtzqbLn8dThOEdhM12NGqt4S7xQHDmLOTKveJc2_2Bv4SsIKpvoDSVe--36Kt_dTKKIrrbaP_Dp2QLqBkmHpuufs2InF8vO4od3RnmoqjM2bHe9hM3xn44tp0tsuTZv187sXR8d1pn6mO9waxHFLoMVq3gZtWBB-aTy-rkPMMuuCODmE-sRYD6UCsQijGUdutpTkmuT-rfsFfpQZPoonrnX9ABwJufoDdeo5pcKk"/></div>
+<h3 class="text-sm font-medium text-gray-900 dark:text-white">Köpek Oyuncakları</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Köpeklerin eğlenmesi için çeşitli oyuncaklar.</p>
+<div class="flex items-center justify-between">
+<p class="text-lg font-bold text-gray-900 dark:text-white">₺20.00</p>
+</div>
+<button class="mt-2 w-full rounded bg-primary/20 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40">Sepete Ekle</button>
+</div>
+<div class="group relative flex flex-col gap-3">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-800"><img alt="Kedi Kıyafetleri" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0cwwtDq9fJ0Gs9_pzzUD6Vr8fd-FvSKgABV-0FOvdZReDz0D3QCuvMcqQ7ncPFE3cuSMPnd0fDiVitpqY7QMDFnMqSE3YkMn4JJGrI5r0RBn1UEhbYGpcT6k--PEh5TyrPl_aL1Awk5U3BFpSEGc-zmksO3PHUzJGCTfWhHdqUpAAkRKUktHb8BCCLiCZHcgIZk2T_XnUGqslzUQ8EdBz5RHKRd7ZZeRuyOavASTNedCeUHr8TqBxt0sUQiTm9_C1JPb1PgkshSU"/></div>
+<h3 class="text-sm font-medium text-gray-900 dark:text-white">Kedi Kıyafetleri</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Şık ve rahat kedi kıyafetleri.</p>
+<div class="flex items-center justify-between">
+<p class="text-lg font-bold text-gray-900 dark:text-white">₺45.00</p>
+</div>
+<button class="mt-2 w-full rounded bg-primary/20 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40">Sepete Ekle</button>
+</div>
+<div class="group relative flex flex-col gap-3">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-800"><img alt="Köpek Kıyafetleri" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpsTPQd_Ff--eqnocq7q9_ZsZqJStMSGo3IDigK9tw3vfBwvBIRje21wNjFdhF8B6fhLlP7c98prcJG07AozenY0xpxN3FtNsUM9BR4Zusg3Gz7QiLyBbwSUXbEWPsdHkXDrd6f4t9BNsNsnIrmzma2EETTeMbBV_2xyo2MBFNhlPy2L9DH7oocrUMqATkCVNwLg8zN6GQ823qdWsfXgt6M3STh9sRFnsIlw-RE9uG5e-H8aPF_tF0tKP8_jOguN8QH8wL7604qnk"/></div>
+<h3 class="text-sm font-medium text-gray-900 dark:text-white">Köpek Kıyafetleri</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Şık ve rahat köpek kıyafetleri.</p>
+<div class="flex items-center justify-between">
+<p class="text-lg font-bold text-gray-900 dark:text-white">₺55.00</p>
+</div>
+<button class="mt-2 w-full rounded bg-primary/20 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40">Sepete Ekle</button>
+</div>
+<div class="group relative flex flex-col gap-3">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-800"><img alt="Kedi Aksesuarları" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLhc4zciliwAL4MVQIrh630yOVDVwVvMmc9FMHEumWsRcYIOeDF7Bz2evpwhhTMnkBC6uPPmtWMBBym1HMYLWYB-BhwxL9Ub6ytHQu6RA7IhVvZK8ccm9UMIeUx8-ozcxnM7-obsWKf22h3-UAHQPD94c6kPvMjvRDKUKWHqW3JEcsQ01gdO_sG5E4P9FKd00tS2mfmHUFBBWVTaJBacqie5XPMQzSQuInIS4seJq6BfjxQcjtrJEFmh57eki4LRLSN-thyGskNUo"/></div>
+<h3 class="text-sm font-medium text-gray-900 dark:text-white">Kedi Aksesuarları</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Kediler için kullanışlı aksesuarlar.</p>
+<div class="flex items-center justify-between">
+<p class="text-lg font-bold text-gray-900 dark:text-white">₺12.00</p>
+</div>
+<button class="mt-2 w-full rounded bg-primary/20 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40">Sepete Ekle</button>
+</div>
+<div class="group relative flex flex-col gap-3">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-800"><img alt="Köpek Aksesuarları" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbydisYef-668SmNBxBWOYIrghwOeSDbU0-Jd7ykn8TZRsakui6GfiQOSQVtImkmQYmfpkEQzrwwlE6FmByjR6DHTzMZGWkkWUhQJxZvWmQq8gWls97egEZdQcDuroW7TlTZJJVJHZYaL5GqPekp-M5DuRLoyKpOH1Az6HPmgnViPuu6ticZ1kJs3LH62q_R9xcYRGbmchYbrprvgmKYGIcZ_XHGN89MymveRjHRdDyIen_XblQymBeikQkEmH9aaiwrdBtF02Akc"/></div>
+<h3 class="text-sm font-medium text-gray-900 dark:text-white">Köpek Aksesuarları</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Köpekler için kullanışlı aksesuarlar.</p>
+<div class="flex items-center justify-between">
+<p class="text-lg font-bold text-gray-900 dark:text-white">₺18.00</p>
+</div>
+<button class="mt-2 w-full rounded bg-primary/20 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40">Sepete Ekle</button>
+</div>
+</div>
+<div class="mt-10 flex items-center justify-center">
+<nav aria-label="Pagination" class="isolate inline-flex -space-x-px rounded-md shadow-sm">
+<a class="relative inline-flex items-center rounded-l-md px-2 py-2 text-gray-400 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 focus:z-20 focus:outline-offset-0" href="#">
+<span class="sr-only">Previous</span>
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path clip-rule="evenodd" d="M12.79 5.23a.75.75 0 01-.02 1.06L8.832 10l3.938 3.71a.75.75 0 11-1.04 1.08l-4.5-4.25a.75.75 0 010-1.08l4.5-4.25a.75.75 0 011.06.02z" fill-rule="evenodd"></path></svg>
+</a>
+<a aria-current="page" class="relative z-10 inline-flex items-center bg-primary px-4 py-2 text-sm font-semibold text-white focus:z-20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#">1</a>
+<a class="relative inline-flex items-center px-4 py-2 text-sm font-semibold text-gray-900 dark:text-gray-200 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 focus:z-20 focus:outline-offset-0" href="#">2</a>
+<a class="relative hidden items-center px-4 py-2 text-sm font-semibold text-gray-900 dark:text-gray-200 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 focus:z-20 focus:outline-offset-0 md:inline-flex" href="#">3</a>
+<span class="relative inline-flex items-center px-4 py-2 text-sm font-semibold text-gray-700 dark:text-gray-400 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 focus:outline-offset-0">...</span>
+<a class="relative hidden items-center px-4 py-2 text-sm font-semibold text-gray-900 dark:text-gray-200 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 focus:z-20 focus:outline-offset-0 md:inline-flex" href="#">8</a>
+<a class="relative inline-flex items-center rounded-r-md px-2 py-2 text-gray-400 ring-1 ring-inset ring-gray-300 dark:ring-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 focus:z-20 focus:outline-offset-0" href="#">
+<span class="sr-only">Next</span>
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path clip-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" fill-rule="evenodd"></path></svg>
+</a>
+</nav>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

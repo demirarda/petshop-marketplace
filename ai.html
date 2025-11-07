@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ef4444",
+              "background-light": "#f8fafc",
+              "background-dark": "#1e293b",
+            },
+            fontFamily: {
+              "display": ["Inter"],
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px",
+            },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-white dark:bg-slate-900 font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-gray-200 dark:border-slate-800 px-10 py-3">
+<div class="flex items-center gap-4 text-gray-900 dark:text-white">
+<div class="h-8 w-8 text-red-500">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-gray-900 dark:text-white">PetPal</h2>
+</div>
+<div class="flex flex-1 justify-end gap-4 items-center">
+<button class="flex cursor-pointer items-center justify-center rounded-full h-10 w-10 bg-white dark:bg-slate-900 hover:bg-gray-100 dark:hover:bg-slate-800 text-gray-600 dark:text-gray-400">
+<span class="material-symbols-outlined text-2xl"> help </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC7JgFJU5lqFm2DSFXQUJBTR3Q8II3ugHmY3YTw6PUz23q_wEHJec24xn5UJNivY7LROR6KafWO4ICnA0fB7rM_oVrCE-9MFAYdfbH27UCwgoxrdmnSGb1G52plWdu9VnHb7W2G4Cb70BnYXSRlbCGC5ZYVvdi2MSbzNYJ7wLZG-txLVA8AG4ZeHQZp4IvTv8scwdWuR6jzKjNXw72m5l-pngsfN87677hVxaLL8s6ZD-B1s3MlNRp5DCaxvlmWFpkHfgpUwI6kd04");'></div>
+</div>
+</header>
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-8 bg-slate-50 dark:bg-slate-950">
+<div class="w-full max-w-2xl flex flex-col gap-6">
+<div class="text-center">
+<h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white">AI Assistant</h1>
+<p class="text-gray-600 dark:text-gray-400 mt-2">Ask me anything about pet care, products, or services.</p>
+</div>
+<div class="border rounded-xl shadow-sm bg-white dark:bg-slate-900 dark:border-slate-800 flex flex-col h-[600px]">
+<div class="flex items-center gap-4 px-4 py-3 border-b dark:border-slate-800">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAM02eZZI71Tmg4zoMM7sE1XY32CnJbjL_w6Byjt0BTkjQ4vqVTCsxQAS2WiDjUDfjlR67DLqV7d-qM-uFPLrjWz52MQJSUVcciBQ5YylOr_SVgdoUEII41JEZQz5SJalKJtRH83HP0f20BX2P0vzu49e0lANhng6MdtADGT6rBtN67HexkX0YoVDJ7q0sB2H3CjjI39u15QyMs3pDytdGiLrMfGm-OgovxImGo2akrwSRsoVmbEpjB2waWPjGFgDiTRhKfEGoiQIg");'></div>
+<span class="absolute bottom-0 right-0 block h-3 w-3 rounded-full bg-green-500 border-2 border-white dark:border-slate-900"></span>
+</div>
+<div class="flex flex-col">
+<p class="font-semibold text-gray-900 dark:text-white">Buddy</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Online</p>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto p-4 space-y-4">
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 h-8 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCbX9gkngTVaaftSwg97BB8ZKbCaMvilaYmufhneUoSkK2C8ETSZSJ1qPUPeU2lUfnyF8OdiNhRSPZH-hfSJPX5JY2SF9gUXjCgQQk4ONYiXVVG-xnuIGRbE68QV3l7vZOFgsjqpY5mmaRy_A7rkCX-M0bBPQ_FKC8oHjGPydaVkUQ5IhGMeKDX2Op16OUJTel1nEAiqVua2ITLYI5YTPTUrRWqziBI0QOPe-0wMdUWD2kc7PamylsuUp0kX4uGTIXs14HvV9MxYWI");'></div>
+<div class="flex flex-col gap-1 items-start">
+<p class="text-xs text-gray-500 dark:text-gray-400">Buddy</p>
+<p class="rounded-lg px-4 py-2 bg-gray-100 dark:bg-slate-800 text-gray-800 dark:text-gray-200 max-w-xs">Hello! How can I help you today?</p>
+</div>
+</div>
+</div>
+<div class="p-4 border-t dark:border-slate-800">
+<div class="flex items-center gap-2">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800 text-gray-800 dark:text-gray-200 focus:outline-0 focus:ring-2 focus:ring-red-500 h-12 placeholder:text-gray-500 dark:placeholder:text-gray-400 p-3 text-base border-transparent focus:border-red-500" placeholder="Type your message..." value=""/>
+<button class="flex min-w-[48px] h-12 w-12 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-red-500 text-white text-sm font-bold tracking-[0.015em] hover:bg-red-600 transition-colors">
+<span class="material-symbols-outlined"> send </span>
+</button>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white px-4 pb-2">Quick Questions</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 p-4">
+<button class="flex w-full items-center justify-center rounded-lg h-12 px-4 bg-red-500/10 dark:bg-red-500/20 text-red-500 hover:bg-red-500/20 dark:hover:bg-red-500/30 text-sm font-medium transition-colors">
+<span>What are the best foods for my dog?</span>
+</button>
+<button class="flex w-full items-center justify-center rounded-lg h-12 px-4 bg-red-500/10 dark:bg-red-500/20 text-red-500 hover:bg-red-500/20 dark:hover:bg-red-500/30 text-sm font-medium transition-colors">
+<span>How often should I groom my cat?</span>
+</button>
+<button class="flex w-full items-center justify-center rounded-lg h-12 px-4 bg-red-500/10 dark:bg-red-500/20 text-red-500 hover:bg-red-500/20 dark:hover:bg-red-500/30 text-sm font-medium transition-colors">
+<span>What are the signs of a healthy pet?</span>
+</button>
+<button class="flex w-full items-center justify-center rounded-lg h-12 px-4 bg-red-500/10 dark:bg-red-500/20 text-red-500 hover:bg-red-500/20 dark:hover:bg-red-500/30 text-sm font-medium transition-colors">
+<span>How can I find a local vet?</span>
+</button>
+</div>
+</div>
+<div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white px-4 pb-2">Frequently Asked Questions</h3>
+<div class="flex flex-col p-4 gap-3">
+<details class="flex flex-col rounded-lg border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 group" open="">
+<summary class="flex cursor-pointer items-center justify-between gap-4 py-3 list-none">
+<p class="font-medium text-gray-800 dark:text-gray-200">What is your return policy?</p>
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 group-open:rotate-180 transition-transform"> expand_more </span>
+</summary>
+<p class="text-gray-600 dark:text-gray-400 pb-3">
+                    We offer a 30-day return policy on all products. Please ensure items are unused and in their original packaging. Contact our customer service for a return authorization.
+                  </p>
+</details>
+<details class="flex flex-col rounded-lg border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 group">
+<summary class="flex cursor-pointer items-center justify-between gap-4 py-3 list-none">
+<p class="font-medium text-gray-800 dark:text-gray-200">Do you offer any discounts?</p>
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 group-open:rotate-180 transition-transform"> expand_more </span>
+</summary>
+<p class="text-gray-600 dark:text-gray-400 pb-3">
+                    Yes, we offer exclusive discounts for our newsletter subscribers and seasonal promotions. Keep an eye on our website and social media channels for updates.
+                  </p>
+</details>
+<details class="flex flex-col rounded-lg border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 group">
+<summary class="flex cursor-pointer items-center justify-between gap-4 py-3 list-none">
+<p class="font-medium text-gray-800 dark:text-gray-200">How can I track my order?</p>
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 group-open:rotate-180 transition-transform"> expand_more </span>
+</summary>
+<p class="text-gray-600 dark:text-gray-400 pb-3">
+                    Once your order is shipped, you will receive a confirmation email with a tracking number. You can use this number to check the status of your delivery.
+                  </p>
+</details>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

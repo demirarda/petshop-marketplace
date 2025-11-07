@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetPal - Veterinary Appointments</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#DC2626", // Red
+                        "background-light": "#FFFFFF", // White
+                        "background-dark": "#1F2937", // Dark Gray
+                        "card-light": "#F9FAFB", // Lighter Gray
+                        "card-dark": "#374151", // Medium Gray
+                        "text-light": "#111827", // Darkest Gray
+                        "text-dark": "#F9FAFB", // Light Gray
+                        "text-muted-light": "#6B7280", // Medium Gray
+                        "text-muted-dark": "#D1D5DB", // Lighter Gray
+                        "border-light": "#E5E7EB", // Light Gray
+                        "border-dark": "#4B5563" // Medium-dark gray
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-border-light dark:border-border-dark">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 text-text-light dark:text-text-dark" href="#">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<span class="text-xl font-bold">PetPal</span>
+</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Hizmetler</a>
+<a class="text-sm font-bold text-primary dark:text-primary" href="#">Veterinerler</a>
+<a class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Blog</a>
+<a class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Kampanyalar</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="md:hidden p-2 rounded-full text-text-muted-light dark:text-text-muted-dark hover:bg-gray-200 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="flex items-center gap-2">
+<button class="px-4 py-2 text-sm font-bold rounded-lg bg-primary text-white hover:bg-primary/90 transition-colors">
+                                Kayıt Ol
+                            </button>
+<button class="px-4 py-2 text-sm font-bold rounded-lg bg-gray-200 dark:bg-card-dark text-text-light dark:text-text-dark hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+                                Giriş Yap
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="text-center mb-12">
+<h1 class="text-4xl md:text-5xl font-bold text-text-light dark:text-text-dark">Veteriner Randevuları</h1>
+<p class="mt-4 text-lg text-text-muted-light dark:text-text-muted-dark max-w-2xl mx-auto">Evcil hayvanlarınız için en iyi veterinerleri bulun ve kolayca randevu alın.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+<div class="bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZQTTDMV1DD8YWA5IkUc2x5v3iBxaIhGQv-XaAsmQIqJuKzbrgdWBtdPu0ig9kPADRnGWenkSFw5IDFZzKJSIdDtAbHMJ0DpSu1T4byFwz7xtUhSRxg2kDjRzC2RwN7NJX6RblggT4Rdpb1JAYDxYT-dSu69r9ZQ9hnIlGqrOFAQnBsdYyc7b61_4RWCGFXw1tT1-ueDR0AKx8Bf5PZ-Hd-7Ub_lWjclN0vNHyPOuPELF1MHxTE6mGwDBAE8pTsQ-NzmgfywCg3_Y");'></div>
+<div class="absolute top-2 right-2 bg-red-100 text-red-800 text-xs font-semibold px-2.5 py-0.5 rounded-full dark:bg-red-900 dark:text-red-300">Acil Servis</div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<a class="text-lg font-bold text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Klinik Adı 1</a>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark mt-1">Gelişmiş Teşhis ve Tedavi Merkezi</p>
+<div class="mt-4 space-y-2 text-sm text-text-muted-light dark:text-text-muted-dark">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base mt-px">location_on</span>
+<span>Klinik Adres 1, İstanbul</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base mt-px">call</span>
+<span>+90 212 123 45 67</span>
+</div>
+</div>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Aşılama</span>
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Cerrahi</span>
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Diş</span>
+<span class="text-xs font-medium bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300 px-2 py-1 rounded-full">+2 more</span>
+</div>
+<div class="mt-4 pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="text-sm font-bold text-text-light dark:text-text-dark">4.8</span>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">(124)</span>
+</div>
+<button class="px-4 py-2 text-sm font-bold rounded-lg bg-primary text-white hover:bg-primary/90 transition-colors">
+                                Randevu Al
+                            </button>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTmDUUYvhnlrrsJdMO5KFnAWtLxxDdlmHty3nKUkv2uEWS8JnI51afe-tTYDWAbc8VJEVR5Acghofc_c_IV-zRrtVPA5kqR5QhgybpxaxqZSHDcGYUkbRCCjFHKRBQAS7Qzgab6g1SCvy9W93ilbnRaXrpcrJkJ6OW_SECb3Rc4w-x_cHf2DRwVhezB525XtMZCe9JSp9bWugV60pIeM6vtnu2n6vY7UJEx4GNm8UzEHMCUPsUHBLUzKoCA1WAD3-2DvX_J04C6zQ");'></div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<a class="text-lg font-bold text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Klinik Adı 2</a>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark mt-1">Aile Dostu Bakım</p>
+<div class="mt-4 space-y-2 text-sm text-text-muted-light dark:text-text-muted-dark">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base mt-px">location_on</span>
+<span>Klinik Adres 2, Ankara</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base mt-px">call</span>
+<span>+90 312 987 65 43</span>
+</div>
+</div>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Genel Kontrol</span>
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Pet Kuaför</span>
+</div>
+<div class="mt-4 pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="text-sm font-bold text-text-light dark:text-text-dark">4.9</span>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">(88)</span>
+</div>
+<button class="px-4 py-2 text-sm font-bold rounded-lg bg-primary text-white hover:bg-primary/90 transition-colors">
+                                Randevu Al
+                            </button>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9a0IdxEw-nDvHgYskYwY7F7krX9Rk2k_vCzoo58jViwkOCdyYmeH6Z8fPqgJzZe64D9t250NLYyUI7F81hnDPldP6xb1Em9SzlwV4rNx5lgrXGklmN2gGGZ_VY0JyI6WYD8EWawmqX7PCp6gUfg5krzVFYC3Uq1HEmczztpo-mCrzGPSgLz-u9pJGVXQKTKS3BHDoy3DLsjctkIp0PVaJPnWp3MO1aG1yDJwu-b72ZKwjG0C2Ak2XgUzZZmOqQQSRatPDgn3KmEw");'></div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<a class="text-lg font-bold text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Klinik Adı 3</a>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark mt-1">Egzotik Hayvan Uzmanları</p>
+<div class="mt-4 space-y-2 text-sm text-text-muted-light dark:text-text-muted-dark">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base mt-px">location_on</span>
+<span>Klinik Adres 3, İzmir</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base mt-px">call</span>
+<span>+90 232 555 12 34</span>
+</div>
+</div>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Röntgen</span>
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Laboratuvar</span>
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Egzotik Bakım</span>
+</div>
+<div class="mt-4 pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="text-sm font-bold text-text-light dark:text-text-dark">4.7</span>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">(210)</span>
+</div>
+<button class="px-4 py-2 text-sm font-bold rounded-lg bg-primary text-white hover:bg-primary/90 transition-colors">
+                                Randevu Al
+                            </button>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBsCyLC_WV2qTjw1ey4V5k-rahRLiTz5CyaXfq4Gu5pumVwO4hpTaJoBc2ajsrVcLJ1Q3E5efMqd6ngBIryGIKtSOWtYvbsLAiRLSQ29iYVhTN7f5ZWNh0pG0V9O2Qx9NWNtZ8X2eeo7PYRfAmBHlZEDF-PHyOhQfSt3ibFy_sePhHaJYaMm7tqjbCHJCW3Uxy89KvSoxguFoppYvgZjISX2q4MH8Wxo0MuhlKhYQuozIqfze7945OKPNygESzaEFhklW4du0t1oas");'></div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<a class="text-lg font-bold text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Klinik Adı 4</a>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark mt-1">Modern ve Şefkatli Yaklaşım</p>
+<div class="mt-4 space-y-2 text-sm text-text-muted-light dark:text-text-muted-dark">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base mt-px">location_on</span>
+<span>Klinik Adres 4, Bursa</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base mt-px">call</span>
+<span>+90 224 444 55 66</span>
+</div>
+</div>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Aşılama</span>
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Beslenme Danışmanlığı</span>
+</div>
+<div class="mt-4 pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="text-sm font-bold text-text-light dark:text-text-dark">4.9</span>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">(152)</span>
+</div>
+<button class="px-4 py-2 text-sm font-bold rounded-lg bg-primary text-white hover:bg-primary/90 transition-colors">
+                                Randevu Al
+                            </button>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300 flex flex-col">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0DcOQlEKV0C22hJJECYfj7cXTpZgDkg1qmYOy5WIkeucksfBkRLyC4WtZ4wol7Zu3yeyHu68de5zN1tBm-Ak6H84BGf6wh7X6c6zdkXJ0IrajcnvyaWcn7FxbOqwcA1tIwrIf-EbF-mlLgLN566pp8zU9FPAQT7j5QZi72AJgs7VE5buRhfT6jTHMyrRZh7YQTlmrogYj6kLE2PDTdpatLCYqFjDvyL-KsNvYQG71_NX2uxKEW7EuoVgFvSyHdeezBNfWzbLeTZo");'></div>
+<div class="absolute top-2 right-2 bg-red-100 text-red-800 text-xs font-semibold px-2.5 py-0.5 rounded-full dark:bg-red-900 dark:text-red-300">Acil Servis</div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<a class="text-lg font-bold text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Klinik Adı 5</a>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark mt-1">Pati Dostu Hizmetler</p>
+<div class="mt-4 space-y-2 text-sm text-text-muted-light dark:text-text-muted-dark">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base mt-px">location_on</span>
+<span>Klinik Adres 5, Antalya</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-base mt-px">call</span>
+<span>+90 242 777 88 99</span>
+</div>
+</div>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Cerrahi</span>
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Dahiliye</span>
+<span class="text-xs font-medium bg-primary/10 text-primary px-2 py-1 rounded-full">Yoğun Bakım</span>
+</div>
+<div class="mt-4 pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="text-sm font-bold text-text-light dark:text-text-dark">4.8</span>
+<span class="text-sm text-text-muted-light dark:text-text-muted-dark">(301)</span>
+</div>
+<button class="px-4 py-2 text-sm font-bold rounded-lg bg-primary text-white hover:bg-primary/90 transition-colors">
+                                Randevu Al
+                            </button>
+</div>
+</div>
+</div>
+<div class="sm:col-span-2 lg:col-span-3 xl:col-span-4 hidden items-center justify-center p-12 text-center bg-card-light dark:bg-card-dark rounded-xl">
+<div>
+<span class="material-symbols-outlined text-6xl text-text-muted-light dark:text-text-muted-dark">
+                            search_off
+                        </span>
+<h3 class="mt-4 text-xl font-semibold text-text-light dark:text-text-dark">Veteriner Bulunamadı</h3>
+<p class="mt-2 text-sm text-text-muted-light dark:text-text-muted-dark">Arama kriterlerinizi değiştirmeyi veya daha sonra tekrar kontrol etmeyi deneyin.</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

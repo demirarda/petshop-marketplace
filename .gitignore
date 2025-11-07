@@ -1,0 +1,65 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+database.db
+database.sqlite
+*.db
+*.sqlite
+
+# Logs
+storage/logs/*.log
+storage/logs/*.txt
+/tmp/*.log
+
+# Cache
+storage/cache/*
+!storage/cache/.gitkeep
+
+# Uploads
+storage/uploads/*
+!storage/uploads/.gitkeep
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Database
+storage/database/*
+!storage/database/.gitkeep
+
+# Vendor (if using Composer)
+/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test files
+test_*.txt
+test_*.php
+*_test.php
+*.cache
+
+# Backup files
+*.backup
+*.bak
+*.old
+Arşiv.zip
+
+# Cookie files
+*_cookies.txt
+cookies.txt
+
+# Node modules (if using npm)
+node_modules/
+package-lock.json
+
+# Temp files
+tmp/
+temp/
+*.tmp

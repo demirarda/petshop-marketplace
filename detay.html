@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetPal - Product Details</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#df2020",
+            "background-light": "#f8f6f6",
+            "background-dark": "#211111",
+          },
+          fontFamily: {
+            "display": ["Work Sans"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-background-dark dark:text-background-light">
+<div class="flex flex-col min-h-screen">
+<header class="bg-white/80 dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20 border-b border-background-light dark:border-background-dark/50">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">PetPal</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+<a class="hover:text-primary transition-colors" href="#">Shop</a>
+<a class="hover:text-primary transition-colors" href="#">Services</a>
+<a class="hover:text-primary transition-colors" href="#">Learn</a>
+<a class="hover:text-primary transition-colors" href="#">Locations</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="hidden sm:inline-flex items-center justify-center h-10 px-4 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary font-bold text-sm hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+              Sign in
+            </button>
+<button class="flex items-center justify-center size-10 rounded-full bg-background-light dark:bg-background-dark/50 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</button>
+<button class="flex items-center justify-center size-10 rounded-full bg-background-light dark:bg-background-dark/50 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="max-w-6xl mx-auto">
+<div class="text-sm text-background-dark/60 dark:text-background-light/60 mb-8">
+<a class="hover:text-primary transition-colors" href="#">Shop</a>
+<span> / </span>
+<span>Dog Food</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+<div>
+<div class="aspect-[4/3] rounded-xl bg-cover bg-center mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZpF0QS4Dq_4GwPVS2CKkq8_ut6KFiotjeMGNNKIbF2Hc2uUsv4cAhMIUmR9RDPqJmBSPkx96gwu46UYB7xFhr85GHBjR-cZ0bLErFPgthjGxLoqMG6ZJjyUk82CU5T9b-2XWtXsHeUeYQXHH2tAt-etAv8Lauo_3HtYufDFgCu00lJ-SvNvGHkXEkfMoUsPmVIgoL7f59eHN1GWezjsbD6uXhaKYsIeXdDe7yLqBbCSMgZb8wp245kzRFWv6Ds6Bb8EMt2YSyD7E");'></div>
+<div class="grid grid-cols-4 gap-4">
+<div class="aspect-square rounded-lg bg-cover bg-center cursor-pointer border-2 border-primary" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZpF0QS4Dq_4GwPVS2CKkq8_ut6KFiotjeMGNNKIbF2Hc2uUsv4cAhMIUmR9RDPqJmBSPkx96gwu46UYB7xFhr85GHBjR-cZ0bLErFPgthjGxLoqMG6ZJjyUk82CU5T9b-2XWtXsHeUeYQXHH2tAt-etAv8Lauo_3HtYufDFgCu00lJ-SvNvGHkXEkfMoUsPmVIgoL7f59eHN1GWezjsbD6uXhaKYsIeXdDe7yLqBbCSMgZb8wp245kzRFWv6Ds6Bb8EMt2YSyD7E");'></div>
+<div class="aspect-square rounded-lg bg-cover bg-center cursor-pointer opacity-50 hover:opacity-100 transition-opacity" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDjbchixqp6_uJ4MObaD6FGu7ZBvBdx0pauzovYk_r-Aq7QpPqJc_x-TDZ0C-mwKwaAF3fmBnb1Lr8tQuzuhbnI3lPfV5uuoxhDNRjC8-kyy0T7RJoCEu22IaJorX0YDCmu93OObUQYI6kyqpK-nMBpUeIhFaUdXpux3NRjZe98zJX3vganUVsTIiZeWL2_Jx-hohHOK4J-BYE074bthCCFKhz8Hrqkscbfuvi1071uqHldz3TK4-B8WSJHQe2c7f55uOztEBHqS_I");'></div>
+<div class="aspect-square rounded-lg bg-cover bg-center cursor-pointer opacity-50 hover:opacity-100 transition-opacity" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB3d7khDthctMcfuXoUuFTI7T5lZEcJZAo2OSNFTjd3rnwFCG23tPCo6X74scHz4QbDiMtwmJnQ2oWr1-v3EUFX8HTf3a15jRYtuD9fs-yX0U7vY3KFZjsI6KWGUJFphjmH6PQoPKDEweqvmrcqQc964Z_w6OR7-Uy3v93j4pahMs0aBKYaqm89DIdED6Lfs8acpubip9M_caX6WyRbWNnJ5c49SGqEbQ-RSfIjtMu78cMCq_bM0Ma4EZzvXEoBjg05KDlf5pydPQQ");'></div>
+<div class="aspect-square rounded-lg bg-cover bg-center cursor-pointer opacity-50 hover:opacity-100 transition-opacity" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnoxNFVHb0wgJ-tbaVi6YS18tZWo2bL7OLFZgXv--VGOrbazkGTef_Lut8F7GaXM72o7XJgBGz1wLy53zuyLvI-Ltq6IryNo-G5hdcKuRAVYCLq-7j0OwRkbpfL_5voG5wr8PyPLufl9Q6VyHJitO3OO4irjqBIvhiZzgpP30CDMMK2x5kcMDSfqpDmjvU_TSThAAsHNutL0ZWhwRGBDC1aGahu4GfbXAALPvYnNwJZ1wx9tz6dtgrFD_F9w3MCSq_gtAhHZRQrpI");'></div>
+</div>
+</div>
+<div>
+<span class="inline-block bg-primary/10 text-primary text-xs font-bold px-3 py-1 rounded-full mb-2">PREMIUM</span>
+<h1 class="text-3xl lg:text-4xl font-bold mb-4">NutriPup Premium Dog Food</h1>
+<div class="flex items-center gap-2 mb-4">
+<div class="flex gap-0.5 text-primary">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg class="text-background-dark/20 dark:text-background-light/20" fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg"><path d="M239.2,97.29a16,16,0,0,0-13.81-11L166,81.17,142.72,25.81h0a15.95,15.95,0,0,0-29.44,0L90.07,81.17,30.61,86.32a16,16,0,0,0-9.11,28.06L66.61,153.8,53.09,212.34a16,16,0,0,0,23.84,17.34l51-31,51.11,31a16,16,0,0,0,23.84-17.34l-13.51-58.6,45.1-39.36A16,16,0,0,0,239.2,97.29Zm-15.22,5-45.1,39.36a16,16,0,0,0-5.08,15.71L187.35,216v0l-51.07-31a15.9,15.9,0,0,0-16.54,0l-51,31h0L82.2,157.4a16,16,0,0,0-5.08-15.71L32,102.35a.37.37,0,0,1,0-.09l59.44-5.14a16,16,0,0,0,13.35-9.75L128,32.08l23.2,55.29a16,16,0,0,0,13.35,9.75L224,102.26S224,102.32,224,102.33Z"></path></svg>
+</div>
+<span class="text-sm text-background-dark/60 dark:text-background-light/60">(125 reviews)</span>
+</div>
+<p class="text-lg text-background-dark/80 dark:text-background-light/80 mb-6">High-quality, grain-free formula for all breeds and life stages. It's free from artificial colors, flavors, and preservatives.</p>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="text-3xl font-bold text-primary">$59.99</span>
+<span class="text-xl line-through text-background-dark/50 dark:text-background-light/50">$79.99</span>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 rounded-lg p-4 mb-6">
+<p class="text-sm font-bold text-green-600 dark:text-green-400 mb-2">In Stock</p>
+<div class="flex items-center gap-4">
+<div class="flex items-center border border-background-dark/20 dark:border-background-light/20 rounded">
+<button class="px-3 py-2 text-background-dark/60 dark:text-background-light/60 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">-</button>
+<span class="px-4 py-2 font-bold">1</span>
+<button class="px-3 py-2 text-background-dark/60 dark:text-background-light/60 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">+</button>
+</div>
+<button class="flex-1 bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition-colors">
+                        Add to Cart
+                    </button>
+</div>
+</div>
+<div class="text-sm">
+<p><span class="font-bold">Vendor:</span> PetPal Foods</p>
+<p><span class="font-bold">SKU:</span> PP-DF-001</p>
+</div>
+</div>
+</div>
+<div class="mt-12 lg:mt-16">
+<div class="border-b border-background-dark/10 dark:border-background-light/10">
+<nav aria-label="Tabs" class="-mb-px flex gap-6">
+<a class="border-primary text-primary whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm" href="#">Description</a>
+<a class="border-transparent text-background-dark/60 dark:text-background-light/60 hover:text-primary hover:border-primary/50 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm" href="#">Reviews</a>
+</nav>
+</div>
+<div class="py-6">
+<p class="text-background-dark/80 dark:text-background-light/80 leading-relaxed">
+              NutriPup Premium Dog Food is a high-quality, grain-free formula designed to meet the nutritional needs of dogs of all breeds and life stages. Made with real meat as the primary ingredient, this food provides essential protein for muscle development and maintenance. It also includes a blend of wholesome vegetables and fruits, providing natural sources of vitamins, minerals, and antioxidants. The formula is free from artificial colors, flavors, and preservatives, ensuring a natural and delicious meal that supports your dog's overall health and vitality. Key benefits include improved digestion, a healthy coat, and increased energy levels. Available in various sizes to suit your dog's needs.
+            </p>
+</div>
+</div>
+<div class="mt-12 lg:mt-16">
+<h3 class="text-2xl font-bold mb-6">Customer Reviews</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<p class="text-5xl font-black text-primary">4.6</p>
+<div class="flex flex-col">
+<div class="flex gap-0.5 text-primary">
+<svg fill="currentColor" height="18px" viewBox="0 0 256 256" width="18px" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="18px" viewBox="0 0 256 256" width="18px" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="18px" viewBox="0 0 256 256" width="18px" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="18px" viewBox="0 0 256 256" width="18px" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg class="text-background-dark/20 dark:text-background-light/20" fill="currentColor" height="18px" viewBox="0 0 256 256" width="18px" xmlns="http://www.w3.org/2000/svg"><path d="M239.2,97.29a16,16,0,0,0-13.81-11L166,81.17,142.72,25.81h0a15.95,15.95,0,0,0-29.44,0L90.07,81.17,30.61,86.32a16,16,0,0,0-9.11,28.06L66.61,153.8,53.09,212.34a16,16,0,0,0,23.84,17.34l51-31,51.11,31a16,16,0,0,0,23.84-17.34l-13.51-58.6,45.1-39.36A16,16,0,0,0,239.2,97.29Zm-15.22,5-45.1,39.36a16,16,0,0,0-5.08,15.71L187.35,216v0l-51.07-31a15.9,15.9,0,0,0-16.54,0l-51,31h0L82.2,157.4a16,16,0,0,0-5.08-15.71L32,102.35a.37.37,0,0,1,0-.09l59.44-5.14a16,16,0,0,0,13.35-9.75L128,32.08l23.2,55.29a16,16,0,0,0,13.35,9.75L224,102.26S224,102.32,224,102.33Z"></path></svg>
+</div>
+<p class="text-sm text-background-dark/60 dark:text-background-light/60">Based on 125 reviews</p>
+</div>
+</div>
+<div class="space-y-2 text-sm">
+<div class="flex items-center gap-2"><span class="w-4">5</span><div class="flex-1 h-2 bg-background-dark/10 dark:bg-background-light/10 rounded-full"><div class="h-full bg-primary rounded-full" style="width: 50%;"></div></div><span class="w-8 text-right text-background-dark/60 dark:text-background-light/60">50%</span></div>
+<div class="flex items-center gap-2"><span class="w-4">4</span><div class="flex-1 h-2 bg-background-dark/10 dark:bg-background-light/10 rounded-full"><div class="h-full bg-primary rounded-full" style="width: 30%;"></div></div><span class="w-8 text-right text-background-dark/60 dark:text-background-light/60">30%</span></div>
+<div class="flex items-center gap-2"><span class="w-4">3</span><div class="flex-1 h-2 bg-background-dark/10 dark:bg-background-light/10 rounded-full"><div class="h-full bg-primary rounded-full" style="width: 10%;"></div></div><span class="w-8 text-right text-background-dark/60 dark:text-background-light/60">10%</span></div>
+<div class="flex items-center gap-2"><span class="w-4">2</span><div class="flex-1 h-2 bg-background-dark/10 dark:bg-background-light/10 rounded-full"><div class="h-full bg-primary rounded-full" style="width: 5%;"></div></div><span class="w-8 text-right text-background-dark/60 dark:text-background-light/60">5%</span></div>
+<div class="flex items-center gap-2"><span class="w-4">1</span><div class="flex-1 h-2 bg-background-dark/10 dark:bg-background-light/10 rounded-full"><div class="h-full bg-primary rounded-full" style="width: 5%;"></div></div><span class="w-8 text-right text-background-dark/60 dark:text-background-light/60">5%</span></div>
+</div>
+</div>
+<div class="space-y-8">
+<div class="border-b border-background-dark/10 dark:border-background-light/10 pb-6">
+<div class="flex items-center gap-3 mb-2">
+<div class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAnOYN9TNpnzSUFhAdl-Icp1sbAQ-sVPIPirnYc7NY1R8Y-sTQxujP710aPiK8P4IljS4Ye1ocji240omPjJfXXfxxTBkkUIpXfalW8BVEZWi2gEBKzPu9Tn_Y4dxhny56lNBzglEWU2SOyJuACB9SLkuZAP5MuM8zSprxpNMSh0m-t1BflcTi50AsU3tcHHeyKWiETiN1rpJPjNoSH07ntLM5ZvuSKPZ87krYM8yq8N6gF6RQ_lrTHhxnFgmMwl2vELSAt1gv9bT0");'></div>
+<div>
+<p class="font-semibold">Emily Carter</p>
+<p class="text-sm text-background-dark/60 dark:text-background-light/60">2 months ago</p>
+</div>
+</div>
+<div class="flex gap-0.5 text-primary mb-2">
+<svg fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+</div>
+<p class="text-background-dark/80 dark:text-background-light/80 leading-relaxed">My dog absolutely loves this food! I've noticed a significant improvement in his coat and energy levels since switching to NutriPup. Highly recommend!</p>
+</div>
+<div>
+<div class="flex items-center gap-3 mb-2">
+<div class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEY4uyf_19QuDoHrx6qhcT7eZgWoJPKwl46qFkJcDXd--vlddogglCdKe6OLZluk45M7lSlOiVNcoHOBFJZC2U7bm0kypbwbVacMCjvfSsrvXRtGJ_XmyRs2sj5QF5vgS1VxzWgd9R5AnmMaOBoRY4-lIANJiZYWx-24D3zMcZLHcdHc97Q3rOt85lnMIFNgi6DzIs7bf_Xmg6x7cRTNVG1PIwOeObw8Qv9jSrZRp6N8pbP42Wqb4iKApFWZn_uudmOYuOmBC_DrQ");'></div>
+<div>
+<p class="font-semibold">David Lee</p>
+<p class="text-sm text-background-dark/60 dark:text-background-light/60">3 months ago</p>
+</div>
+</div>
+<div class="flex gap-0.5 text-primary mb-2">
+<svg fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path></svg>
+<svg class="text-background-dark/20 dark:text-background-light/20" fill="currentColor" height="16" viewBox="0 0 256 256" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M239.2,97.29a16,16,0,0,0-13.81-11L166,81.17,142.72,25.81h0a15.95,15.95,0,0,0-29.44,0L90.07,81.17,30.61,86.32a16,16,0,0,0-9.11,28.06L66.61,153.8,53.09,212.34a16,16,0,0,0,23.84,17.34l51-31,51.11,31a16,16,0,0,0,23.84-17.34l-13.51-58.6,45.1-39.36A16,16,0,0,0,239.2,97.29Zm-15.22,5-45.1,39.36a16,16,0,0,0-5.08,15.71L187.35,216v0l-51.07-31a15.9,15.9,0,0,0-16.54,0l-51,31h0L82.2,157.4a16,16,0,0,0-5.08-15.71L32,102.35a.37.37,0,0,1,0-.09l59.44-5.14a16,16,0,0,0,13.35-9.75L128,32.08l23.2,55.29a16,16,0,0,0,13.35,9.75L224,102.26S224,102.32,224,102.33Z"></path></svg>
+</div>
+<p class="text-background-dark/80 dark:text-background-light/80 leading-relaxed">Good quality food, my dog enjoys it. However, the price is a bit on the higher side.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 lg:mt-16">
+<h3 class="text-2xl font-bold mb-6">Related Products</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 lg:gap-6">
+<div class="group">
+<div class="aspect-square bg-cover bg-center rounded-xl mb-3" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDjbchixqp6_uJ4MObaD6FGu7ZBvBdx0pauzovYk_r-Aq7QpPqJc_x-TDZ0C-mwKwaAF3fmBnb1Lr8tQuzuhbnI3lPfV5uuoxhDNRjC8-kyy0T7RJoCEu22IaJorX0YDCmu93OObUQYI6kyqpK-nMBpUeIhFaUdXpux3NRjZe98zJX3vganUVsTIiZeWL2_Jx-hohHOK4J-BYE074bthCCFKhz8Hrqkscbfuvi1071uqHldz3TK4-B8WSJHQe2c7f55uOztEBHqS_I");'></div>
+<h4 class="font-semibold group-hover:text-primary transition-colors">Interactive Dog Toy</h4>
+<p class="text-sm text-background-dark/60 dark:text-background-light/60">Keeps your dog entertained.</p>
+</div>
+<div class="group">
+<div class="aspect-square bg-cover bg-center rounded-xl mb-3" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB3d7khDthctMcfuXoUuFTI7T5lZEcJZAo2OSNFTjd3rnwFCG23tPCo6X74scHz4QbDiMtwmJnQ2oWr1-v3EUFX8HTf3a15jRYtuD9fs-yX0U7vY3KFZjsI6KWGUJFphjmH6PQoPKDEweqvmrcqQc964Z_w6OR7-Uy3v93j4pahMs0aBKYaqm89DIdED6Lfs8acpubip9M_caX6WyRbWNnJ5c49SGqEbQ-RSfIjtMu78cMCq_bM0Ma4EZzvXEoBjg05KDlf5pydPQQ");'></div>
+<h4 class="font-semibold group-hover:text-primary transition-colors">Durable Dog Leash</h4>
+<p class="text-sm text-background-dark/60 dark:text-background-light/60">Strong and comfortable.</p>
+</div>
+<div class="group">
+<div class="aspect-square bg-cover bg-center rounded-xl mb-3" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnoxNFVHb0wgJ-tbaVi6YS18tZWo2bL7OLFZgXv--VGOrbazkGTef_Lut8F7GaXM72o7XJgBGz1wLy53zuyLvI-Ltq6IryNo-G5hdcKuRAVYCLq-7j0OwRkbpfL_5voG5wr8PyPLufl9Q6VyHJitO3OO4irjqBIvhiZzgpP30CDMMK2x5kcMDSfqpDmjvU_TSThAAsHNutL0ZWhwRGBDC1aGahu4GfbXAALPvYnNwJZ1wx9tz6dtgrFD_F9w3MCSq_gtAhHZRQrpI");'></div>
+<h4 class="font-semibold group-hover:text-primary transition-colors">Stainless Steel Bowl</h4>
+<p class="text-sm text-background-dark/60 dark:text-background-light/60">Easy to clean and durable.</p>
+</div>
+<div class="group">
+<div class="aspect-square bg-cover bg-center rounded-xl mb-3" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZpF0QS4Dq_4GwPVS2CKkq8_ut6KFiotjeMGNNKIbF2Hc2uUsv4cAhMIUmR9RDPqJmBSPkx96gwu46UYB7xFhr85GHBjR-cZ0bLErFPgthjGxLoqMG6ZJjyUk82CU5T9b-2XWtXsHeUeYQXHH2tAt-etAv8Lauo_3HtYufDFgCu00lJ-SvNvGHkXEkfMoUsPmVIgoL7f59eHN1GWezjsbD6uXhaKYsIeXdDe7yLqBbCSMgZb8wp245kzRFWv6Ds6Bb8EMt2YSyD7E");'></div>
+<h4 class="font-semibold group-hover:text-primary transition-colors">Organic Dog Treats</h4>
+<p class="text-sm text-background-dark/60 dark:text-background-light/60">Healthy and delicious.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

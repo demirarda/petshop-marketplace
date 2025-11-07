@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetShop Marketplace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#FF7F50", // Coral
+            "secondary": "#48D1CC", // Teal
+            "background-light": "#F8F9FA",
+            "background-dark": "#102215",
+            "text-light": "#2F4F4F", // Dark Slate Gray
+            "text-dark": "#F8F9FA",
+            "accent": "#FFD700" // Yellow
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col bg-background-light font-display text-text-light dark:bg-background-dark dark:text-text-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light p-4 pb-2 justify-between dark:bg-background-dark">
+<div class="flex shrink-0 items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="User's profile picture of Alex" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUcMoPVu80mWsKwrs_j7dVwYr1cFML60aGfn6B__R21bkA_XKjeNEH50J6zmXER-KmrZe-V6R_2k-LClpcM88yeVXp9s_SR_OkwgfcLydtaBKtTA2mach442QU9FCkpsmWG3KoepNN5cnHlMWA3cIXRcPm7tAY1aj5wZQU8YFv1H2-1IIm3OuWDW8cx03TZifuBR3QNoqdne9ySoX0KWjSn9kiCijfdC9vTZhcw0Gml7sKu9aOtb77hBnBF6pQlkr6jTkJ6vAVYwEj");'></div>
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">Hello, Alex!</h2>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="relative flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-text-light dark:text-text-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-3xl">notifications</span>
+<div class="absolute top-2 right-2 size-2.5 rounded-full bg-accent"></div>
+</button>
+</div>
+</div>
+<div class="h-5 bg-background-light dark:bg-background-dark"></div>
+<!-- Hero Banner Card -->
+<div class="px-4">
+<div class="bg-cover bg-center flex flex-col items-stretch justify-end rounded-xl pt-[132px]" data-alt="A happy golden retriever puppy sitting in a grassy field" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6a5RUIbgcrHzk3sUsIasYLp_Eu_P6fTswiK1vWN59uyUWW7JFD65DuDHXP8batWbb_ADbMOk2rWy5LB_BYLjAyJo95anC9vJfuNQYQf-0xZScxHqW3-ROlD5PPmcv_HBsy9xPNTfiABBg2Y1hE-DwizxZWGsG4MQBWIdKp6XHz39m0adTi8-gbX7rjh9lM-Cf2u6XOZSkduJiZsNDrV8FuQhVnGsayYxVmSeu2pVQCxPthRisq8wLhr8WvKL7n_1VO0mJDmkEOANX");'>
+<div class="flex w-full items-end justify-between gap-4 p-4">
+<div class="flex max-w-[440px] flex-1 flex-col gap-1">
+<p class="text-white tracking-light text-2xl font-bold leading-tight max-w-[440px]">Find Your New Best Friend!</p>
+<p class="text-white text-base font-medium leading-normal">Up to 20% off on all puppy supplies.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-5 bg-background-light dark:bg-background-dark"></div>
+<!-- Main Services Grid -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-3 p-4">
+<div class="flex flex-1 gap-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white p-4 flex-col dark:bg-background-dark/50">
+<span class="material-symbols-outlined text-secondary text-3xl">pets</span>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Pet for Sale</h2>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">Find your new best friend</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white p-4 flex-col dark:bg-background-dark/50">
+<span class="material-symbols-outlined text-secondary text-3xl">local_hospital</span>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Vet Clinics</h2>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">Nearby clinics and vets</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white p-4 flex-col dark:bg-background-dark/50">
+<span class="material-symbols-outlined text-secondary text-3xl">search</span>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Lost &amp; Found</h2>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">Report lost or found pets</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white p-4 flex-col dark:bg-background-dark/50">
+<span class="material-symbols-outlined text-secondary text-3xl">groups</span>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Find a Breeder</h2>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">Connect with breeders</p>
+</div>
+</div>
+</div>
+<div class="h-1 bg-background-light dark:bg-background-dark"></div>
+<!-- AI Assistant Card -->
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-[0_0_12px_rgba(0,0,0,0.07)] dark:shadow-[0_0_12px_rgba(255,255,255,0.07)] bg-white dark:bg-background-dark/50 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-[16/7] bg-cover @xl:w-2/5 @xl:aspect-square" data-alt="A friendly robot mascot waving" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB6BynQ3VIThJjTm4y7Y3bb6EAurqIgUavVXSWzbpH8oLN7H0A0A-40fEGdsLhcpNXNKWip8m0AVldPIDUIrSqeWXx7UIjs7gpDvbzQ5pUHyyVLwh4J3N_58NF-pm8UwevwGpg65sb-e-oh7-F5qJEBNWb-BrRkWXopabew1H3oupS2g5yWqomgArzQmS7bgF3XtRtQ1HPMi4LozqNyiqoYx0M_hNaXnKZTHDSZuICYP9jxWrqhRb8Ak2wSE6yD85KtS0zypWwmcG9A");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4 @xl:px-4">
+<p class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">Need Pet Advice?</p>
+<p class="text-text-light/80 dark:text-text-dark/80 text-base font-normal leading-normal">Our AI assistant can help with health, nutrition, and training questions.</p>
+<div class="pt-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal">
+<span class="truncate">Ask PetPal AI</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Additional Services -->
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Other Services</h3>
+<div class="grid grid-cols-2 gap-3 p-4 pt-0">
+<a href="mobileAdoption.html" class="flex w-full items-center gap-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white p-3 dark:bg-background-dark/50">
+<div class="flex size-10 items-center justify-center rounded-lg bg-primary/20 text-primary"><span class="material-symbols-outlined">pets</span></div>
+<p class="text-text-light dark:text-text-dark text-base font-medium">Sahiplendirme</p>
+</a>
+<div class="flex w-full items-center gap-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white p-3 dark:bg-background-dark/50">
+<div class="flex size-10 items-center justify-center rounded-lg bg-primary/20 text-primary"><span class="material-symbols-outlined">pet_supplies</span></div>
+<p class="text-text-light dark:text-text-dark text-base font-medium">Pet Food</p>
+</div>
+<div class="flex w-full items-center gap-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white p-3 dark:bg-background-dark/50">
+<div class="flex size-10 items-center justify-center rounded-lg bg-primary/20 text-primary"><span class="material-symbols-outlined">toys</span></div>
+<p class="text-text-light dark:text-text-dark text-base font-medium">Accessories</p>
+</div>
+<div class="flex w-full items-center gap-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white p-3 dark:bg-background-dark/50">
+<div class="flex size-10 items-center justify-center rounded-lg bg-primary/20 text-primary"><span class="material-symbols-outlined">school</span></div>
+<p class="text-text-light dark:text-text-dark text-base font-medium">Training</p>
+</div>
+</div>
+<div class="h-24 bg-background-light dark:bg-background-dark"></div> <!-- Spacer for Nav Bar -->
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-1/2 w-full max-w-md -translate-x-1/2 border-t border-gray-200 dark:border-gray-700 bg-white/80 p-2 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="flex items-center justify-around">
+<button class="flex flex-col items-center gap-1 p-2 rounded-lg text-primary">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-bold">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 rounded-lg text-text-light/60 dark:text-text-dark/60">
+<span class="material-symbols-outlined">storefront</span>
+<span class="text-xs font-medium">Shop</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 rounded-lg text-text-light/60 dark:text-text-dark/60">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-xs font-medium">Appointments</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 rounded-lg text-text-light/60 dark:text-text-dark/60">
+<span class="material-symbols-outlined">chat</span>
+<span class="text-xs font-medium">Messages</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 rounded-lg text-text-light/60 dark:text-text-dark/60">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Public+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ec1313",
+              "background-light": "#f8f6f6",
+              "background-dark": "#221010",
+              "content-light": "#1a1a1a",
+              "content-dark": "#e5e5e5",
+              "subtle-light": "#808080",
+              "subtle-dark": "#a3a3a3",
+              "border-light": "#e5e5e5",
+              "border-dark": "#333333"
+            },
+            fontFamily: {
+              "display": ["Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-content-light dark:text-content-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-border-light dark:border-border-dark px-10 py-4">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-primary">
+<svg class="h-8 w-8" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-2xl font-bold">PetPal</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Kedi</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Köpek</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Küçük Dostlar</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Kus</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Akvaryum</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-subtle-light dark:text-subtle-dark">search</span>
+<input class="form-input w-full min-w-40 max-w-64 rounded-lg border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark placeholder:text-subtle-light dark:placeholder:text-subtle-dark pl-10 pr-4 py-2 text-sm focus:ring-primary focus:border-primary" placeholder="Search" value=""/>
+</div>
+<div class="flex gap-2">
+<button class="relative flex items-center justify-center rounded-lg h-10 px-4 bg-primary/10 dark:bg-primary/20 text-primary text-sm font-bold transition-colors hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined mr-2">shopping_cart</span>
+                    Sepetim
+                    <span class="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-white text-xs font-bold">3</span>
+</button>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-background-light dark:bg-background-dark hover:bg-primary/10 dark:hover:bg-primary/20 text-content-light dark:text-content-dark hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite_border</span>
+</button>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-background-light dark:bg-background-dark hover:bg-primary/10 dark:hover:bg-primary/20 text-content-light dark:text-content-dark hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="px-4 sm:px-10 lg:px-20 xl:px-40 py-10 flex-1">
+<div class="mx-auto max-w-5xl">
+<div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+<h1 class="text-4xl font-bold tracking-tight">Sepetim</h1>
+<a class="text-sm font-medium text-primary hover:underline" href="#">Alışveriş Listem</a>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2">
+<div class="bg-background-light dark:bg-background-dark rounded-lg shadow-sm">
+<div class="hidden sm:grid grid-cols-12 gap-4 px-6 py-4 border-b border-border-light dark:border-border-dark">
+<div class="col-span-6 text-sm font-medium text-subtle-light dark:text-subtle-dark">Ürün</div>
+<div class="col-span-2 text-sm font-medium text-subtle-light dark:text-subtle-dark text-center">Fiyat</div>
+<div class="col-span-2 text-sm font-medium text-subtle-light dark:text-subtle-dark text-center">Adet</div>
+<div class="col-span-2 text-sm font-medium text-subtle-light dark:text-subtle-dark text-right">Toplam</div>
+</div>
+<div class="divide-y divide-border-light dark:divide-border-dark">
+<div class="grid grid-cols-12 gap-4 items-center p-6">
+<div class="col-span-2 sm:col-span-1">
+<div class="aspect-square rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDa8JbQUx-OBQ9dM7cyPuXohB6-oTokrcjC7EyXk-3Z9pr0yStIWHanl_1q9sAek0XABaKcsU7KguBchTJiO-LuMXIHLEplpMQ0BPayS9Zvhxgr1xVS_ApgLru6yv8vu5XMcVQbYMVt8EoXvUnaWkbZqCtwwHsqafEGLtloleYwPRNDmXKrzZTXiXT2wHNx-dE6b-2GLDMpmCzVBM2hvPPFI5APCJlHEeNdLH6fkZ_nEKJX9iPcdfd7zMG5ZB0ianLIPhzB2tkcluQ");'></div>
+</div>
+<div class="col-span-10 sm:col-span-5">
+<p class="font-bold">Premium Dog Food</p>
+<p class="text-sm text-subtle-light dark:text-subtle-dark">High-quality nutrition for adult dogs</p>
+</div>
+<div class="col-span-4 sm:col-span-2 text-center">$29.99</div>
+<div class="col-span-4 sm:col-span-2 flex items-center justify-center gap-2">
+<button class="h-8 w-8 rounded-full border border-border-light dark:border-border-dark hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">-</button>
+<span>2</span>
+<button class="h-8 w-8 rounded-full border border-border-light dark:border-border-dark hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">+</button>
+</div>
+<div class="col-span-4 sm:col-span-2 text-right font-bold">$59.98</div>
+<div class="col-span-12 sm:col-span-12 sm:text-right mt-2 sm:mt-0">
+<button class="text-sm font-medium text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-base align-bottom mr-1">delete</span>Kaldır
+                        </button>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-4 items-center p-6">
+<div class="col-span-2 sm:col-span-1">
+<div class="aspect-square rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAHY8BpanVdVeq-Z93B_gTJdb_E3UYpJVfGkYvH85D7QQiXyzHRYcn_E3p4F3jS4xMCiDsaXfUp5MMrcAJCLF92yNaAhvRrAGqjUtkmXcN4q82P0GxmeJStLaUAh4RMYMkJarStzE5MOP3zhNLfSK773xBlapRBkXgMcDdGydc163f1-vQ9dCNMbiC_SWU4UvtIVGH4urbuuD6cafjBEFk_wLc4SLlvF56tcGzi2PLLvTtxygechPBj5XADXa3LCS6g4QWRcmxum3k");'></div>
+</div>
+<div class="col-span-10 sm:col-span-5">
+<p class="font-bold">Interactive Cat Toy</p>
+<p class="text-sm text-subtle-light dark:text-subtle-dark">Engaging toy to keep your cat active</p>
+</div>
+<div class="col-span-4 sm:col-span-2 text-center">$14.99</div>
+<div class="col-span-4 sm:col-span-2 flex items-center justify-center gap-2">
+<button class="h-8 w-8 rounded-full border border-border-light dark:border-border-dark hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">-</button>
+<span>1</span>
+<button class="h-8 w-8 rounded-full border border-border-light dark:border-border-dark hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">+</button>
+</div>
+<div class="col-span-4 sm:col-span-2 text-right font-bold">$14.99</div>
+<div class="col-span-12 sm:col-span-12 sm:text-right mt-2 sm:mt-0">
+<button class="text-sm font-medium text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-base align-bottom mr-1">delete</span>Kaldır
+                        </button>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-4 items-center p-6">
+<div class="col-span-2 sm:col-span-1">
+<div class="aspect-square rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDWPosDuSlbkQDG_8pwnseKFGs18tKRs72IgbLapjyeDwZfm6dGUmGjXyHLgCLob9DU2k5f5GPGCeIrGb6r18ikDzipSqvLC8epU90ojW6uqPbJYV8lDqtPWFxn3WIPjxYUD1pPD6CUw9K-P-9ljuWF8rdNiB-UE2UnFENmrTpayLtQxD9ODydspt2pOpBSP_vOa4MqhGjrsqZJ2rxVK-Ky6k5yZvQpQPAxNE25gXB1yDErBN7kaRDUeTp8dd62WXDDCOL1YBJgVqg");'></div>
+</div>
+<div class="col-span-10 sm:col-span-5">
+<p class="font-bold">Wild Bird Seed Mix</p>
+<p class="text-sm text-subtle-light dark:text-subtle-dark">Nutritious seed mix for wild birds</p>
+</div>
+<div class="col-span-4 sm:col-span-2 text-center">$9.99</div>
+<div class="col-span-4 sm:col-span-2 flex items-center justify-center gap-2">
+<button class="h-8 w-8 rounded-full border border-border-light dark:border-border-dark hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">-</button>
+<span>3</span>
+<button class="h-8 w-8 rounded-full border border-border-light dark:border-border-dark hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">+</button>
+</div>
+<div class="col-span-4 sm:col-span-2 text-right font-bold">$29.97</div>
+<div class="col-span-12 sm:col-span-12 sm:text-right mt-2 sm:mt-0">
+<button class="text-sm font-medium text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-base align-bottom mr-1">delete</span>Kaldır
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1">
+<div class="bg-background-light dark:bg-background-dark rounded-lg shadow-sm p-6 sticky top-10">
+<h3 class="text-xl font-bold mb-4">Sipariş Özeti</h3>
+<div class="space-y-3 text-sm">
+<div class="flex justify-between">
+<p class="text-subtle-light dark:text-subtle-dark">Ara Toplam</p>
+<p>$104.96</p>
+</div>
+<div class="flex justify-between">
+<p class="text-subtle-light dark:text-subtle-dark">Kargo</p>
+<p>$5.00</p>
+</div>
+<div class="flex justify-between">
+<p class="text-subtle-light dark:text-subtle-dark">Vergi</p>
+<p>$8.40</p>
+</div>
+<div class="border-t border-border-light dark:border-border-dark my-4"></div>
+<div class="flex justify-between font-bold text-lg">
+<p>Toplam</p>
+<p>$118.36</p>
+</div>
+</div>
+<div class="mt-6 space-y-3">
+<button class="w-full flex items-center justify-center rounded-lg h-12 px-6 bg-primary text-white text-sm font-bold hover:opacity-90 transition-opacity">
+<span class="truncate">Ödemeye Geç</span>
+</button>
+<button class="w-full flex items-center justify-center rounded-lg h-12 px-6 bg-primary/10 dark:bg-primary/20 text-primary text-sm font-bold hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<span class="truncate">Sepeti Boşalt</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

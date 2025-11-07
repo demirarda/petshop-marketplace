@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pet Sales Marketplace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4A90E2", // Friendly blue as requested
+              "background-light": "#F8F9FA",
+              "background-dark": "#102215",
+              "text-light-primary": "#333333",
+              "text-light-secondary": "#888888",
+              "text-dark-primary": "#E0E0E0",
+              "text-dark-secondary": "#A0A0A0",
+              "surface-light": "#FFFFFF",
+              "surface-dark": "#1A2C1F",
+              "border-light": "#E0E0E0",
+              "border-dark": "#304035",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col overflow-x-hidden group/design-root">
+<!-- Main Content Area -->
+<main class="flex flex-1 flex-col pb-24">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-border-light/80 bg-background-light/80 p-4 pb-3 backdrop-blur-sm dark:border-border-dark/80 dark:bg-background-dark/80">
+<div class="flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-text-light-primary dark:text-text-dark-primary">arrow_back</span>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold tracking-tight text-text-light-primary dark:text-text-dark-primary">🐕 Pet Sales</h1>
+<div class="flex w-10 items-center justify-end">
+<button class="flex h-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-transparent text-text-light-primary dark:text-text-dark-primary">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</header>
+<!-- Pet Product Grid -->
+<div class="grid grid-cols-2 gap-4 p-4">
+<div class="group flex flex-col gap-2 rounded-xl bg-surface-light p-2 shadow-sm transition-transform duration-200 ease-in-out hover:scale-[1.02] dark:bg-surface-dark">
+<div class="w-full aspect-[3/4] overflow-hidden rounded-lg">
+<img class="h-full w-full bg-cover bg-center bg-no-repeat object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A cute golden retriever puppy sitting on grass" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9MPB-LEck5HiTNAFynUnFi-eaGEyEavfEAhcd79Ixi9j7ffznXP_enH0pI1nHto5Wq7skFRz_SwNdIklhgrTDJPkbRTa-FD4vYWsrrGVcS3nDOXa_FMeEluKrLDHRZU9RKsuIYI5yLn-SN9Z9mGmj5b6Ot5FFEXmvQli3L9WW0Rv7wQAzRQ54p9i-ncwcyR-7mEAOoLwPvDbSFWS_h8lD9fYx_1sQC5wN7nIxuitZaAlR6nSesvlhUhMh-paHsPfeKZJelkdk5IiY"/>
+</div>
+<div class="flex flex-col px-1 pb-1">
+<p class="text-base font-bold text-text-light-primary dark:text-text-dark-primary">Golden Retriever</p>
+<p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">Happy Paws Kennel</p>
+<p class="mt-1 text-base font-semibold text-primary dark:text-primary/90">$1200</p>
+</div>
+</div>
+<div class="group flex flex-col gap-2 rounded-xl bg-surface-light p-2 shadow-sm transition-transform duration-200 ease-in-out hover:scale-[1.02] dark:bg-surface-dark">
+<div class="w-full aspect-[3/4] overflow-hidden rounded-lg">
+<img class="h-full w-full bg-cover bg-center bg-no-repeat object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A Siberian Husky with blue eyes looking at the camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAtpnFN8IfzjUtxIX5dDCS_Y9EGrgnVkXDmXBBwU9vhj6iuqEGEhsRvK1Xp0kxFuTWXywOfl5il3xIRJihEkmZRmtQUvsTBg1XvbBwYU0ydAfkj1IU6CDao7S99j21bcVVvSq0M1H_xSHHPkxLS6wGAjzceZO4JQksAXnghWr-xQ6SOnUZXoASoICiAR8EJE5KhL6Vp1Xn5iEjtxbanulmHYoZGa5tWjqC-KtZ_umwy_0jiF9ngdOEOm4IvMXYtpjCVDrm9P7h1GmS"/>
+</div>
+<div class="flex flex-col px-1 pb-1">
+<p class="text-base font-bold text-text-light-primary dark:text-text-dark-primary">Siberian Husky</p>
+<p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">Arctic Wonders</p>
+<p class="mt-1 text-base font-semibold text-primary dark:text-primary/90">$1500</p>
+</div>
+</div>
+<div class="group flex flex-col gap-2 rounded-xl bg-surface-light p-2 shadow-sm transition-transform duration-200 ease-in-out hover:scale-[1.02] dark:bg-surface-dark">
+<div class="w-full aspect-[3/4] overflow-hidden rounded-lg">
+<img class="h-full w-full bg-cover bg-center bg-no-repeat object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A cute kitten with large eyes looking up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa571Ix_fllzKr5qBtaHpEP4ATjf2_abHNUCxz4KZtWS0ZRO5X-DSr8CAiHphAY-MVlfivPO1hqCA74L9JARprS2eEQwuyVRAmsPeXljSkE6rS42PSlNq8GRWzTso5A7ASL4zIoJNK5EwGLSw8tm-jYrvhjHso9pXPu423ZXPJVO_n_0bKiNSOHiwebI_iFGONiqNhT0nxvI5VMaKyyktdRfkD28i1XbESNRWl2L1skQy92r8OabTHfUCpE4U5ZJc4GEwZzNkyLYvr"/>
+</div>
+<div class="flex flex-col px-1 pb-1">
+<p class="text-base font-bold text-text-light-primary dark:text-text-dark-primary">Maine Coon Kitten</p>
+<p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">Gentle Giants</p>
+<p class="mt-1 text-base font-semibold text-primary dark:text-primary/90">$1000</p>
+</div>
+</div>
+<div class="group flex flex-col gap-2 rounded-xl bg-surface-light p-2 shadow-sm transition-transform duration-200 ease-in-out hover:scale-[1.02] dark:bg-surface-dark">
+<div class="w-full aspect-[3/4] overflow-hidden rounded-lg">
+<img class="h-full w-full bg-cover bg-center bg-no-repeat object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A British Shorthair cat sitting calmly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgSdsc3IsAmmYpF06IMLYzM1RCJglrnimtz3LTFfcvnij2C5peXCTkiHGd1EZAc4G-fcOvOxR_2XWpRdwPYGiWiWHKJYbRew8QhqIwN6CmIDUP7-DgouGgrp15ak-r_3Hu7OYjP9WrgyhQDLzXdxblz5OXWmdCqh8tWl3iQeRA0NYWSVe1FSfiCBOhbXWP6zS2mLKcgdl45nR9xRgVBY_750QK7BMTrf4OOK0Byyq4WOpt1cczKzjgcmmVfsMkqd4zUAkxpxXltsy8"/>
+</div>
+<div class="flex flex-col px-1 pb-1">
+<p class="text-base font-bold text-text-light-primary dark:text-text-dark-primary">British Shorthair</p>
+<p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">Royal Felines</p>
+<p class="mt-1 text-base font-semibold text-primary dark:text-primary/90">$1300</p>
+</div>
+</div>
+<div class="group flex flex-col gap-2 rounded-xl bg-surface-light p-2 shadow-sm transition-transform duration-200 ease-in-out hover:scale-[1.02] dark:bg-surface-dark">
+<div class="w-full aspect-[3/4] overflow-hidden rounded-lg">
+<img class="h-full w-full bg-cover bg-center bg-no-repeat object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A French Bulldog puppy sitting on a wooden floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9yy6h21Wg--_3_H1JLrYDPoOb4BfmObcnMFJ1oaOmm62G7WzKhc12Hr5f9P3ONk5ne4iM_cp5Eex_1fbWVl63zv2_AujiJ9HC6MsSx8TBYlEGIO4WzNhr4Kv5ZySFCxedhJtqUSVNga7PmcrZWnNC8MZcFaj_EgbPnYxgwzr66PGqbBdwKxM2bi5kv11YcthZR5EtnsBMRJl0Eii2qG_Xy1-wnVfiVMeOErJSSHB8DTgceiWId3mInpVka-1hwG_vhfXPnT8UCDOX"/>
+</div>
+<div class="flex flex-col px-1 pb-1">
+<p class="text-base font-bold text-text-light-primary dark:text-text-dark-primary">French Bulldog</p>
+<p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">City Pups Breeders</p>
+<p class="mt-1 text-base font-semibold text-primary dark:text-primary/90">$2000</p>
+</div>
+</div>
+<div class="group flex flex-col gap-2 rounded-xl bg-surface-light p-2 shadow-sm transition-transform duration-200 ease-in-out hover:scale-[1.02] dark:bg-surface-dark">
+<div class="w-full aspect-[3/4] overflow-hidden rounded-lg">
+<img class="h-full w-full bg-cover bg-center bg-no-repeat object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A yellow Labrador puppy playing in a field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv9vtje8vBuGRH4FbxDTyV35f_t5uYFzBXC1w0Ym3KsQoacs3gGF5NFa6jmPposs_w-bm_hnWcniZGC_fBpnYJpq5D6367aAg32WN2oj9gmO8S620u4YdxGLiOkFed1z2PqNVQ80bADZXcKpGdL-ADf7FAIcP3iA83gHKJ0OumegpLPvmEZPg3A7fDhsWD-rOgJ9wyi2Rt6ISxLiqICXbe2cOl_quwbgaNCNkEu6pmkaol3lXIPup2px4e9HW5_j2PLnWAaQPR9XyN"/>
+</div>
+<div class="flex flex-col px-1 pb-1">
+<p class="text-base font-bold text-text-light-primary dark:text-text-dark-primary">Labrador Puppy</p>
+<p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">Loyal Companions</p>
+<p class="mt-1 text-base font-semibold text-primary dark:text-primary/90">$1100</p>
+</div>
+</div>
+</div>
+<!-- Loading Indicator -->
+<div class="flex flex-col gap-3 p-4">
+<p class="text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary">Loading more pets...</p>
+<div class="h-1.5 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-surface-dark">
+<div class="h-1.5 rounded-full bg-primary" style="width: 50%;"></div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 z-10 w-full max-w-md border-t border-border-light bg-background-light/90 backdrop-blur-lg dark:border-border-dark dark:bg-background-dark/90">
+<div class="flex items-center justify-around px-2 pb-2 pt-1">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 py-2 text-text-light-secondary dark:text-text-dark-secondary" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 rounded-full bg-primary/10 py-2 text-primary dark:bg-primary/20 dark:text-primary/90" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<p class="text-xs font-medium">Sales</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 py-2 text-text-light-secondary dark:text-text-dark-secondary" href="#">
+<span class="material-symbols-outlined">stethoscope</span>
+<p class="text-xs font-medium">Vets</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 py-2 text-text-light-secondary dark:text-text-dark-secondary" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium">Profile</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

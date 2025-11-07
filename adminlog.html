@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .tooltip {
+            position: relative;
+            display: inline-block;
+        }
+        .tooltip .tooltiptext {
+            visibility: hidden;
+            width: 200px;
+            background-color: #555;
+            color: #fff;
+            text-align: center;
+            border-radius: 6px;
+            padding: 5px 0;
+            position: absolute;
+            z-index: 1;
+            bottom: 125%;
+            left: 50%;
+            margin-left: -100px;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .tooltip:hover .tooltiptext {
+            visibility: visible;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-primary/20 dark:border-primary/30 px-10 py-3">
+<div class="flex items-center gap-4 text-black dark:text-white">
+<div class="w-6 h-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-black dark:text-white text-xl font-bold">PetPal</h2>
+</div>
+<div class="flex flex-1 justify-end items-center gap-8">
+<nav class="flex items-center gap-6">
+<a class="text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white text-sm font-medium" href="#">Dashboard</a>
+<a class="text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white text-sm font-medium" href="#">Customers</a>
+<a class="text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white text-sm font-medium" href="#">Pets</a>
+<a class="text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white text-sm font-medium" href="#">Services</a>
+<a class="text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white text-sm font-medium" href="#">Staff</a>
+<a class="text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white text-sm font-medium" href="#">Reports</a>
+</nav>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAAqJDavrCe1s_JKs-elyoLPb-vEUy2F08QZw-bKROHJK7MIQAhElUX4oBCl7TJJf1T1RXH2h4uoaYdwzMGS0J2aJ_pThE8b8jK5Bb92w1-pxH1dWwRDeDYmoKHPiAx_ql02cDnFeFyqf-pggqILoENiaRCYbAS4QKcRZa7MyWV0lCjFAPEcIauG_axQNAbpQxVGUxu7RYjswiNYUPScX1W6NGUMu_WfAobL95GxAUHKCGCA5ERRlYLEs16Uzl7VxkzWki7nzEG_6Y");'></div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto py-10 px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8">
+<div class="flex flex-col gap-1">
+<h1 class="text-3xl font-bold text-black dark:text-white">Audit Logs</h1>
+<p class="text-black/60 dark:text-white/60">Track and monitor all system activities and user actions.</p>
+</div>
+<a class="inline-flex items-center justify-center gap-2 rounded-lg h-10 px-4 bg-primary/10 dark:bg-primary/20 text-primary text-sm font-medium hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors" href="#">
+<span class="material-symbols-outlined">arrow_back</span>
+<span>Back to Dashboard</span>
+</a>
+</div>
+<div class="overflow-x-auto rounded-lg border border-primary/20 dark:border-primary/30 bg-background-light dark:bg-background-dark">
+<table class="min-w-full divide-y divide-primary/20 dark:divide-primary/30">
+<thead class="bg-background-light dark:bg-background-dark">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-medium text-black/60 dark:text-white/60 uppercase tracking-wider" scope="col">ID</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-black/60 dark:text-white/60 uppercase tracking-wider" scope="col">User ID</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-black/60 dark:text-white/60 uppercase tracking-wider" scope="col">Action</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-black/60 dark:text-white/60 uppercase tracking-wider" scope="col">IP Address</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-black/60 dark:text-white/60 uppercase tracking-wider" scope="col">User Agent</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-black/60 dark:text-white/60 uppercase tracking-wider" scope="col">Date</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-primary/20 dark:divide-primary/30">
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-black dark:text-white">1</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/80 dark:text-white/80">user123</td>
+<td class="px-6 py-4 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-primary/10 dark:bg-primary/20 text-primary">Created</span></td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60">192.168.1.100</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60 max-w-xs truncate tooltip">
+                                    Mozilla/5.0 (Windows NT 10.0; Win64; x64) ...
+                                    <span class="tooltiptext bg-black/80 text-white text-xs rounded p-2">Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36</span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60">2024-01-15 10:00:00</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-black dark:text-white">2</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/80 dark:text-white/80">admin456</td>
+<td class="px-6 py-4 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-primary/10 dark:bg-primary/20 text-primary">Updated</span></td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60">192.168.1.101</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60 max-w-xs truncate tooltip">
+                                    Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)...
+                                    <span class="tooltiptext bg-black/80 text-white text-xs rounded p-2">Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.1.1 Safari/605.1.15</span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60">2024-01-15 10:30:00</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-black dark:text-white">3</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/80 dark:text-white/80">user789</td>
+<td class="px-6 py-4 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-red-400/20 text-red-600 dark:bg-red-400/30 dark:text-red-400">Deleted</span></td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60">192.168.1.102</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60 max-w-xs truncate tooltip">
+                                    Mozilla/5.0 (iPhone; CPU iPhone OS 14_6 like Mac OS X)...
+                                    <span class="tooltiptext bg-black/80 text-white text-xs rounded p-2">Mozilla/5.0 (iPhone; CPU iPhone OS 14_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.1.1 Mobile/15E148 Safari/604.1</span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60">2024-01-15 11:00:00</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-black dark:text-white">4</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/80 dark:text-white/80">user123</td>
+<td class="px-6 py-4 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-400/20 text-green-600 dark:bg-green-400/30 dark:text-green-400">Logged In</span></td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60">192.168.1.100</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60 max-w-xs truncate tooltip">
+                                    Mozilla/5.0 (Windows NT 10.0; Win64; x64)...
+                                    <span class="tooltiptext bg-black/80 text-white text-xs rounded p-2">Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36</span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60">2024-01-15 12:00:00</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-black dark:text-white">5</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/80 dark:text-white/80">admin456</td>
+<td class="px-6 py-4 whitespace-nowrap"><span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-yellow-400/20 text-yellow-600 dark:bg-yellow-400/30 dark:text-yellow-400">Failed Login</span></td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60">192.168.1.103</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60 max-w-xs truncate tooltip">
+                                    Mozilla/5.0 (Android 11; Mobile; rv:68.0)...
+                                    <span class="tooltiptext bg-black/80 text-white text-xs rounded p-2">Mozilla/5.0 (Android 11; Mobile; rv:68.0) Gecko/68.0 Firefox/68.0</span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-black/60 dark:text-white/60">2024-01-15 13:00:00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

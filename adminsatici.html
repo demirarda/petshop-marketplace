@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vendor Management - PetPal</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                        "content-light": "#fdfcfc",
+                        "content-dark": "#2d1616",
+                        "text-light": "#181111",
+                        "text-dark": "#f8f6f6",
+                        "muted-light": "#896161",
+                        "muted-dark": "#a18a8a",
+                        "border-light": "#e6dbdb",
+                        "border-dark": "#472d2d",
+                        "success-light": "#d1fae5",
+                        "success-dark": "#10b981",
+                        "success-text-light": "#065f46",
+                        "success-text-dark": "#d1fae5",
+                        "danger-light": "#fee2e2",
+                        "danger-dark": "#ef4444",
+                        "danger-text-light": "#991b1b",
+                        "danger-text-dark": "#fee2e2",
+                        "warning-light": "#fef3c7",
+                        "warning-dark": "#f59e0b",
+                        "warning-text-light": "#92400e",
+                        "warning-text-dark": "#fef3c7",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="flex min-h-screen flex-col">
+<header class="bg-background-light/80 dark:bg-background-dark/80 sticky top-0 z-10 w-full border-b border-border-light dark:border-border-dark backdrop-blur-md">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-text-light dark:text-text-dark">PetPal Admin</h1>
+</div>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-muted-light dark:text-muted-dark hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="text-sm font-medium text-muted-light dark:text-muted-dark hover:text-primary transition-colors" href="#">Orders</a>
+<a class="text-sm font-medium text-muted-light dark:text-muted-dark hover:text-primary transition-colors" href="#">Products</a>
+<a class="text-sm font-medium text-muted-light dark:text-muted-dark hover:text-primary transition-colors" href="#">Customers</a>
+<a class="text-sm font-medium text-primary dark:text-primary font-bold" href="#">Vendors</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="relative rounded-full p-2 text-muted-light dark:text-muted-dark hover:bg-primary/10">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="aspect-square w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANqB4-L5NbW8aWuhB1h8GA_TXtnsMWF92cONylH_iK-sI5wZDblTuyyoTROoSZh8ijL665GVACgITowBcmSbe40zNPraEtbFSXiYusvJXcjYzoBrirY9QXw15JbVwuMR1Af-We_8CBmbx6VVWZsvDmwq_TSLfd4bmGy9qC4Mfg1vY6enadynhm0sgIkbWaHmY-V1smxNtUYijQ16TYRjwUUQfx3W1MPHcfJRhMqd-eveX4Zp1sZX50TJHU733gOa4DnK7H6Fbkl20");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+<div class="flex flex-col items-start gap-4 md:flex-row md:items-center md:justify-between">
+<div>
+<h2 class="text-3xl font-bold tracking-tight text-text-light dark:text-text-dark">Vendor'lar</h2>
+<p class="mt-1 text-sm text-muted-light dark:text-muted-dark">Manage vendor applications and their status.</p>
+</div>
+<a class="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white shadow-sm transition-colors hover:bg-opacity-80 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-background-dark" href="#">
+<span class="material-symbols-outlined">arrow_back</span>
+                        Return to Dashboard
+                    </a>
+</div>
+<div class="mt-8 flow-root">
+<div class="-mx-4 -my-2 overflow-x-auto sm:-mx-6 lg:-mx-8">
+<div class="inline-block min-w-full py-2 align-middle sm:px-6 lg:px-8">
+<div class="overflow-hidden rounded-lg border border-border-light dark:border-border-dark bg-content-light dark:bg-content-dark shadow-sm">
+<table class="min-w-full divide-y divide-border-light dark:divide-border-dark">
+<thead class="bg-background-light dark:bg-background-dark">
+<tr>
+<th class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-text-light dark:text-text-dark sm:pl-6" scope="col">ID</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-text-light dark:text-text-dark" scope="col">Shop Name</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-text-light dark:text-text-dark" scope="col">Email</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-text-light dark:text-text-dark" scope="col">Status</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-text-light dark:text-text-dark" scope="col">Creation Date</th>
+<th class="relative py-3.5 pl-3 pr-4 sm:pr-6" scope="col"><span class="sr-only">Actions</span></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border-light dark:divide-border-dark">
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-text-light dark:text-text-dark sm:pl-6">#12345</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">Paws &amp; Play</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">pawsandplay@email.com</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-success-light dark:bg-success-dark/30 px-2.5 py-0.5 text-xs font-medium text-success-text-light dark:text-success-text-dark">Approved</span>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">2023-08-15</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6"></td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-text-light dark:text-text-dark sm:pl-6">#67890</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">Whiskers &amp; Wags</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">whiskersandwags@email.com</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-danger-light dark:bg-danger-dark/30 px-2.5 py-0.5 text-xs font-medium text-danger-text-light dark:text-danger-text-dark">Rejected</span>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">2023-09-20</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6"></td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-text-light dark:text-text-dark sm:pl-6">#11223</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">Pet Paradise</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">petparadise@email.com</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-warning-light dark:bg-warning-dark/30 px-2.5 py-0.5 text-xs font-medium text-warning-text-light dark:text-warning-text-dark">Pending</span>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">2023-10-05</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<div class="flex items-center justify-end gap-2">
+<button class="rounded bg-success-light/50 dark:bg-success-dark/30 p-1.5 text-success-text-light dark:text-success-text-dark hover:bg-success-light dark:hover:bg-success-dark/50 transition-colors">
+<span class="material-symbols-outlined text-base">check</span>
+</button>
+<button class="rounded bg-danger-light/50 dark:bg-danger-dark/30 p-1.5 text-danger-text-light dark:text-danger-text-dark hover:bg-danger-light dark:hover:bg-danger-dark/50 transition-colors">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</div>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-text-light dark:text-text-dark sm:pl-6">#44556</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">Tail Waggers</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">tailwaggers@email.com</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-success-light dark:bg-success-dark/30 px-2.5 py-0.5 text-xs font-medium text-success-text-light dark:text-success-text-dark">Approved</span>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">2023-11-12</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6"></td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-text-light dark:text-text-dark sm:pl-6">#77889</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">Furry Friends</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">furryfriends@email.com</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-warning-light dark:bg-warning-dark/30 px-2.5 py-0.5 text-xs font-medium text-warning-text-light dark:text-warning-text-dark">Pending</span>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-muted-light dark:text-muted-dark">2023-12-01</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<div class="flex items-center justify-end gap-2">
+<button class="rounded bg-success-light/50 dark:bg-success-dark/30 p-1.5 text-success-text-light dark:text-success-text-dark hover:bg-success-light dark:hover:bg-success-dark/50 transition-colors">
+<span class="material-symbols-outlined text-base">check</span>
+</button>
+<button class="rounded bg-danger-light/50 dark:bg-danger-dark/30 p-1.5 text-danger-text-light dark:text-danger-text-dark hover:bg-danger-light dark:hover:bg-danger-dark/50 transition-colors">
+<span class="material-symbols-outlined text-base">close</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-background-light dark:bg-background-dark border-t border-border-light dark:border-border-dark">
+<div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+<p class="text-center text-sm text-muted-light dark:text-muted-dark">© 2024 PetPal. All rights reserved.</p>
+</div>
+</footer>
+</div>
+
+</body></html>

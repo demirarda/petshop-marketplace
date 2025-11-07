@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Lexend%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: '#f20d0d',
+              'background-light': '#f8f5f5',
+              'background-dark': '#221010',
+            },
+            fontFamily: {
+              display: ['Lexend'],
+            },
+            borderRadius: {
+              DEFAULT: '0.25rem',
+              lg: '0.5rem',
+              xl: '0.75rem',
+              full: '9999px',
+            },
+          },
+        },
+      };
+    </script>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-zinc-900 dark:text-zinc-100">
+<div class="flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="border-b border-zinc-200/50 dark:border-zinc-800/50 px-4 lg:px-10 py-3">
+<div class="mx-auto flex max-w-7xl items-center justify-between">
+<div class="flex items-center gap-4 text-zinc-900 dark:text-zinc-100">
+<div class="h-8 w-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">PetPal</h2>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium hover:text-primary" href="#">Shop</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Services</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Pharmacy</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Stories</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Locations</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="rounded-lg h-10 px-4 text-sm font-bold bg-zinc-100 dark:bg-zinc-800 text-zinc-900 dark:text-zinc-100 hover:bg-zinc-200 dark:hover:bg-zinc-700">
+              Sign in
+            </button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-900 dark:text-zinc-100 hover:bg-zinc-200 dark:hover:bg-zinc-700">
+<span class="material-symbols-outlined text-xl"> shopping_cart </span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
+<div class="flex flex-col gap-8">
+<nav class="flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400">
+<a class="hover:text-primary" href="#">Clinics</a>
+<span>/</span>
+<span class="font-medium text-zinc-800 dark:text-zinc-200">Pet Health Clinic</span>
+</nav>
+<div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+<div class="md:col-span-2">
+<h1 class="text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">Pet Health Clinic</h1>
+<div class="mt-2 flex items-center gap-2">
+<div class="flex items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star</span>
+<span class="material-symbols-outlined text-base">star_half</span>
+</div>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">4.8 (1200+ reviews)</p>
+</div>
+<p class="mt-4 text-zinc-600 dark:text-zinc-400">
+                  Pet Health Clinic is a full-service animal hospital providing comprehensive pet care services in San Francisco. We offer a wide range of medical, surgical, and
+                  dental services.
+                </p>
+<div class="mt-6 rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-6">
+<dl class="grid grid-cols-1 gap-y-4 text-sm sm:grid-cols-2 sm:gap-x-8">
+<div>
+<dt class="font-medium text-zinc-500 dark:text-zinc-400">Address</dt>
+<dd class="mt-1 text-zinc-800 dark:text-zinc-200">123 Main Street, San Francisco, CA 94105</dd>
+</div>
+<div>
+<dt class="font-medium text-zinc-500 dark:text-zinc-400">Phone</dt>
+<dd class="mt-1 text-zinc-800 dark:text-zinc-200">(555) 123-4567</dd>
+</div>
+<div>
+<dt class="font-medium text-zinc-500 dark:text-zinc-400">Services</dt>
+<dd class="mt-1 text-zinc-800 dark:text-zinc-200">Wellness exams, vaccinations, surgery, dental care, and more</dd>
+</div>
+<div>
+<dt class="font-medium text-zinc-500 dark:text-zinc-400">Hours</dt>
+<dd class="mt-1 text-zinc-800 dark:text-zinc-200">Mon-Fri: 8am-7pm, Sat: 9am-5pm, Sun: Closed</dd>
+</div>
+<div>
+<dt class="font-medium text-zinc-500 dark:text-zinc-400">Emergency</dt>
+<dd class="mt-1 flex items-center gap-2 font-semibold text-green-600">
+<span class="material-symbols-outlined text-lg"> verified </span>
+<span>Available</span>
+</dd>
+</div>
+</dl>
+</div>
+</div>
+<div class="aspect-h-4 aspect-w-3 overflow-hidden rounded-xl">
+<img alt="Pet Health Clinic" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoB4ILWMggBzNy7qYuPKaPtV5jBkCWiPpDm7O_wOVgWCr8MeS0nhxq_W-2vrJ--yQoNpUe2Q_0sae0I0ldalxEx_wvwEE5tiw1oeBB_qFVlLNmL1_xkPMdFfkvNmcLAN9pKtyID4wOZtJO6Lk1YN7RJi0ed-H73IGgHLbtVcI3SfuTf8MwveaJ_DFINtclJNHR4Xz7HNW6UkQxPbOQQwaf26SCxdfVd6lq4vnARmn5wkN7HeT5HjmRexzFcFlYXFTMsuLwk8I2hH4"/>
+</div>
+</div>
+<div>
+<h2 class="text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">Available Appointments</h2>
+<div class="mt-6 space-y-8">
+<div>
+<h3 class="text-lg font-bold text-zinc-800 dark:text-zinc-200">Monday, July 15</h3>
+<div class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">9:00 AM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">10:00 AM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">11:00 AM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-zinc-800 dark:text-zinc-200">Tuesday, July 16</h3>
+<div class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">9:00 AM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">10:00 AM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">11:00 AM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">2:00 PM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">3:00 PM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-zinc-800 dark:text-zinc-200">Wednesday, July 17</h3>
+<div class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">9:00 AM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">10:00 AM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+<div class="flex items-center justify-between rounded-lg border border-zinc-200/80 dark:border-zinc-800/50 bg-white dark:bg-zinc-900/50 p-3">
+<p class="font-medium">11:00 AM</p>
+<button class="rounded h-8 px-3 text-sm font-bold bg-primary text-white hover:bg-primary/90">Book</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="border-t border-zinc-200/50 dark:border-zinc-800/50">
+<div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+<div class="flex flex-col items-center justify-between gap-4 md:flex-row">
+<nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-zinc-500 dark:text-zinc-400">
+<a class="hover:text-primary" href="#">About</a>
+<a class="hover:text-primary" href="#">Contact</a>
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+</nav>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">© 2023 PetPal. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+<div @click.away="open = false" class="fixed inset-0 z-50 flex items-center justify-center bg-zinc-900/75" style="display: none" x-data="{ open: false }" x-show="open" x-transition:enter="ease-out duration-300" x-transition:enter-end="opacity-100" x-transition:enter-start="opacity-0" x-transition:leave="ease-in duration-200" x-transition:leave-end="opacity-0" x-transition:leave-start="opacity-100">
+<div class="w-full max-w-md rounded-xl bg-background-light dark:bg-background-dark p-6 shadow-xl">
+<div class="flex items-center justify-between">
+<h2 class="text-xl font-bold">Book Appointment</h2>
+<button @click="open = false" class="text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<form class="mt-6 space-y-4">
+<div>
+<label class="block text-sm font-medium text-zinc-700 dark:text-zinc-300" for="petName">Pet's Name</label>
+<input class="mt-1 block w-full rounded border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-800 focus:border-primary focus:ring-primary" id="petName" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-medium text-zinc-700 dark:text-zinc-300" for="petType">Pet Type</label>
+<input class="mt-1 block w-full rounded border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-800 focus:border-primary focus:ring-primary" id="petType" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-zinc-700 dark:text-zinc-300" for="petAge">Pet's Age</label>
+<input class="mt-1 block w-full rounded border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-800 focus:border-primary focus:ring-primary" id="petAge" type="number"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-zinc-700 dark:text-zinc-300" for="reason">Reason for Visit</label>
+<textarea class="mt-1 block w-full rounded border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-800 focus:border-primary focus:ring-primary" id="reason" rows="3"></textarea>
+</div>
+<div>
+<label class="block text-sm font-medium text-zinc-700 dark:text-zinc-300" for="phone">Phone Number</label>
+<input class="mt-1 block w-full rounded border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-800 focus:border-primary focus:ring-primary" id="phone" type="tel"/>
+</div>
+<div class="pt-4">
+<button class="w-full rounded-lg bg-primary py-2.5 text-sm font-bold text-white hover:bg-primary/90" type="submit">
+              Confirm Booking
+            </button>
+</div>
+</form>
+</div>
+</div>
+<script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+</body></html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ec1313",
+              "background-light": "#f8f6f6",
+              "background-dark": "#221010",
+            },
+            fontFamily: {
+              display: ["Public Sans"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<title>Review Management - PetPal</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen">
+<aside class="fixed flex h-full w-64 flex-col bg-red-700 text-white">
+<div class="border-b border-white/20 p-6 text-center">
+<div class="flex items-center justify-center gap-3">
+<svg class="h-8 w-8 text-white" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<h1 class="text-xl font-bold">PetPal Admin</h1>
+</div>
+</div>
+<nav class="flex-grow space-y-2 p-4">
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="/admin">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,115.55V208a16,16,0,0,1-16,16H168a16,16,0,0,1-16-16V168a8,8,0,0,0-8-8H112a8,8,0,0,0-8,8v40a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V115.55a16,16,0,0,1,5.17-11.78l80-75.48.11-.11a16,16,0,0,1,21.53,0,1.14,1.14,0,0,0,.11.11l80,75.48A16,16,0,0,1,224,115.55Z"></path>
+</svg>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="/admin/users">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"></path>
+</svg>
+<span>Kullanıcılar</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="/admin/products">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M223.68,66.15,135.68,18a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32l80.34,44-29.77,16.3-80.35-44ZM128,120,47.66,76l33.9-18.56,80.34,44ZM40,90l80,43.78v85.79L40,175.82Zm176,85.78h0l-80,43.79V133.82l32-17.51V152a8,8,0,0,0,16,0V107.55L216,90v85.77Z"></path>
+</svg>
+<span>Ürünler</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="/admin/orders">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M72,104a8,8,0,0,1,8-8h96a8,8,0,0,1,0,16H80A8,8,0,0,1,72,104Zm8,40h96a8,8,0,0,0,0-16H80a8,8,0,0,0,0,16ZM232,56V208a8,8,0,0,1-11.58,7.15L192,200.94l-28.42,14.21a8,8,0,0,1-7.16,0L128,200.94,99.58,215.15a8,8,0,0,1-7.16,0L64,200.94,35.58,215.15A8,8,0,0,1,24,208V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56Zm-16,0H40V195.06l20.42-10.22a8,8,0,0,1,7.16,0L96,199.06l28.42-14.22a8,8,0,0,1,7.16,0L160,199.06l28.42-14.22a8,8,0,0,1,7.16,0L216,195.06Z"></path>
+</svg>
+<span>Siparişler</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="/admin/vendors">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96v16a40,40,0,0,0,16,32v64a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V144a40,40,0,0,0,16-32ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-48,0v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm-8-72a24,24,0,0,1-24-24v-8h48v8A24,24,0,0,1,192,136Z"></path>
+</svg>
+<span>Satıcılar</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="/admin/vets">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"></path>
+</svg>
+<span>Veterinerler</span>
+</a>
+<a class="flex items-center gap-3 rounded bg-red-800/50 px-3 py-2 text-sm font-medium" href="/admin/reviews">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M234,141.23l-51.39-9.23L159,84.77A14.1,14.1,0,0,0,151.44,77.22a14.06,14.06,0,0,0-14.88,0A14.1,14.1,0,0,0,128,84.77L104.39,132l-51.39,9.23a14,14,0,0,0-7.82,23.71l37.1,36.17L79,239.26A14,14,0,0,0,94,258a14.06,14.06,0,0,0,6-1.34L128,241.84l28,14.82a14,14,0,0,0,15-1.26,14,14,0,0,0,4.74-15.72L183.72,201.11l37.1-36.17A14,14,0,0,0,234,141.23Z"></path>
+</svg>
+<span>Yorumlar</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="/admin/audit-logs">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H128a8,8,0,0,1,0-16h88A8,8,0,0,1,224,128ZM128,72h88a8,8,0,0,0,0-16H128a8,8,0,0,0,0,16Zm88,112H128a8,8,0,0,0,0,16h88a8,8,0,0,0,0-16ZM82.34,42.34,56,68.69,45.66,58.34A8,8,0,0,0,34.34,69.66l16,16a8,8,0,0,0,11.32,0l32-32A8,8,0,0,0,82.34,42.34Zm0,64L56,132.69,45.66,122.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Zm0,64L56,196.69,45.66,186.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Z"></path>
+</svg>
+<span>Audit Logları</span>
+</a>
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="/">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M218.83,103.77l-80-75.48a1.14,1.14,0,0,1-.11-.11,16,16,0,0,0-21.53,0l-.11.11L37.17,103.77A16,16,0,0,0,32,115.55V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V160h32v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V115.55A16,16,0,0,0,218.83,103.77ZM208,208H160V160a16,16,0,0,0-16-16H112a16,16,0,0,0-16,16v48H48V115.55l.11-.1L128,40l79.9,75.43.11.1Z"></path>
+</svg>
+<span>Ana Sayfa</span>
+</a>
+</nav>
+<div class="border-t border-white/20 p-4">
+<a class="flex items-center gap-3 rounded px-3 py-2 text-sm font-medium hover:bg-red-800/50" href="/auth/logout">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
+</svg>
+<span>Çıkış Yap</span>
+</a>
+</div>
+</aside>
+<main class="ml-64 flex-1 p-8">
+<header class="mb-8 flex items-center justify-between">
+<div>
+<h2 class="text-3xl font-bold text-text-light dark:text-text-dark">Yorum Yönetimi</h2>
+<p class="text-gray-500 dark:text-gray-400">Ürün, satıcı ve veteriner yorumlarını yönetin</p>
+</div>
+</header>
+
+<div class="mb-8 overflow-x-auto rounded-lg bg-white shadow-md dark:bg-gray-800">
+<table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
+<thead class="bg-gray-100 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-400">
+<tr>
+<th class="px-6 py-3" scope="col">ID</th>
+<th class="px-6 py-3" scope="col">Kullanıcı</th>
+<th class="px-6 py-3" scope="col">Tip</th>
+<th class="px-6 py-3" scope="col">Başlık</th>
+<th class="px-6 py-3" scope="col">Yorum</th>
+<th class="px-6 py-3" scope="col">Puan</th>
+<th class="px-6 py-3" scope="col">Durum</th>
+<th class="px-6 py-3" scope="col">Tarih</th>
+<th class="px-6 py-3" scope="col">İşlemler</th>
+</tr>
+</thead>
+<tbody>
+<?php if (!empty($reviews)): ?>
+    <?php foreach ($reviews as $review): ?>
+        <?php
+            $id = is_array($review) ? ($review['id'] ?? '') : ($review->id ?? '');
+            $user_id = is_array($review) ? ($review['user_id'] ?? '') : ($review->user_id ?? '');
+            $target_type = is_array($review) ? ($review['target_type'] ?? '') : ($review->target_type ?? '');
+            $title = is_array($review) ? ($review['title'] ?? '') : ($review->title ?? '');
+            $comment = is_array($review) ? ($review['comment'] ?? '') : ($review->comment ?? '');
+            $rating = is_array($review) ? ($review['rating'] ?? 0) : ($review->rating ?? 0);
+            $is_approved = is_array($review) ? ($review['is_approved'] ?? 0) : ($review->is_approved ?? 0);
+            $created_at = is_array($review) ? ($review['created_at'] ?? '') : ($review->created_at ?? '');
+            
+            // Get user name
+            $db = \Core\Database::getInstance();
+            $user = $db->fetch("SELECT name FROM users WHERE id = ?", [$user_id]);
+            $userName = $user ? $user['name'] : 'Bilinmiyor';
+        ?>
+        <tr class="bg-white dark:bg-gray-800 border-b dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700">
+        <td class="px-6 py-4 font-medium text-gray-900 dark:text-white"><?= htmlspecialchars((string)$id) ?></td>
+        <td class="px-6 py-4"><?= htmlspecialchars($userName) ?></td>
+        <td class="px-6 py-4"><span class="px-2 py-1 text-xs rounded-full <?= $target_type === 'product' ? 'bg-blue-100 text-blue-800' : ($target_type === 'vendor' ? 'bg-green-100 text-green-800' : 'bg-purple-100 text-purple-800') ?>"><?= ucfirst($target_type) ?></span></td>
+        <td class="px-6 py-4"><?= htmlspecialchars($title) ?></td>
+        <td class="px-6 py-4"><?= htmlspecialchars(substr($comment, 0, 50)) . (strlen($comment) > 50 ? '...' : '') ?></td>
+        <td class="px-6 py-4">
+            <div class="flex items-center">
+                <?php for ($i = 1; $i <= 5; $i++): ?>
+                    <span class="text-<?= $i <= $rating ? 'yellow' : 'gray' ?>-400">★</span>
+                <?php endfor; ?>
+                <span class="ml-1 text-sm"><?= $rating ?>/5</span>
+            </div>
+        </td>
+        <td class="px-6 py-4">
+        <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full <?= $is_approved == 1 ? 'bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300' : 'bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-300' ?>">
+            <?= $is_approved == 1 ? 'Onaylı' : 'Beklemede' ?>
+        </span>
+        </td>
+        <td class="px-6 py-4"><?= $created_at ? date('d.m.Y', strtotime($created_at)) : '-' ?></td>
+        <td class="px-6 py-4">
+        <div class="flex items-center gap-2">
+        <?php if ($is_approved == 0): ?>
+            <form method="POST" action="/admin/reviews/<?= htmlspecialchars((string)$id) ?>/approve" class="inline">
+                <input type="hidden" name="csrf_token" value="<?= \Core\CSRF::getToken() ?>">
+                <button type="submit" class="text-green-600 hover:text-green-800" onclick="return confirm('Bu yorumu onaylamak istediğinizden emin misiniz?')">
+                    <span class="material-symbols-outlined text-base">check_circle</span>
+                </button>
+            </form>
+            <form method="POST" action="/admin/reviews/<?= htmlspecialchars((string)$id) ?>/reject" class="inline">
+                <input type="hidden" name="csrf_token" value="<?= \Core\CSRF::getToken() ?>">
+                <button type="submit" class="text-red-600 hover:text-red-800" onclick="return confirm('Bu yorumu reddetmek istediğinizden emin misiniz?')">
+                    <span class="material-symbols-outlined text-base">cancel</span>
+                </button>
+            </form>
+        <?php endif; ?>
+        </div>
+        </td>
+        </tr>
+    <?php endforeach; ?>
+<?php else: ?>
+    <tr>
+        <td colspan="9" class="text-center text-gray-500 dark:text-gray-400 py-8">
+            <span class="material-symbols-outlined text-4xl mb-2">star</span>
+            <div>Henüz yorum bulunamadı</div>
+        </td>
+    </tr>
+<?php endif; ?>
+</tbody>
+</table>
+</div>
+</main>
+</div>
+</body>
+</html>
+

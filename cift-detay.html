@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetConnect - Golden Retriever Breeding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f20d0d",
+              "background-light": "#f8f5f5",
+              "background-dark": "#221010",
+            },
+            fontFamily: {
+              "display": ["Lexend"],
+            },
+            borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-50 border-b border-slate-200 dark:border-slate-800">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-6">
+<a class="flex items-center gap-2" href="#">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_535"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+<span class="text-xl font-bold text-slate-900 dark:text-white">PetConnect</span>
+</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Find a pet</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Find a breeder</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Resources</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 dark:text-slate-500">search</span>
+<input class="form-input w-48 rounded-full border-slate-300 dark:border-slate-700 bg-background-light dark:bg-background-dark pl-10 focus:ring-primary focus:border-primary" placeholder="Search" type="text"/>
+</div>
+<button class="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">favorite</span>
+</button>
+<button class="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">notifications</span>
+</button>
+<div class="h-10 w-10 bg-center bg-no-repeat bg-cover rounded-full" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB6thoMFZpbM7N9t6bIgS18MfVhQhjKVBKk5sylkcTrhaxUrGq_Rp4BbjL2YytuFMlcXvgfdCvVdS0mVtCfTvRAwDbt61n6tb7f8ehtfi94GEtpzhuKj0fF6o0RZcozNpJ4DYKAlTTW7LQEArFJ7IBUuog6hpd-rFodYpLLyCiBBuDYIJ7fYitnZL0tizFSt1bblPd_I0VbYcOkRDJyal5mnFO8MeZ39nv5MEGxf7cqz9206bFaC_YRNNvCdf-Cp623E6KCqnZDV2c");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2">
+<nav aria-label="Breadcrumb" class="text-sm mb-4">
+<ol class="flex items-center space-x-2">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-primary" href="#">Breeding</a></li>
+<li><span class="material-symbols-outlined text-sm text-slate-400">chevron_right</span></li>
+<li><span class="font-medium text-slate-700 dark:text-slate-300">Golden Retriever</span></li>
+</ol>
+</nav>
+<div class="bg-background-light dark:bg-background-dark rounded-xl shadow-lg overflow-hidden">
+<div class="aspect-w-16 aspect-h-9">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQSO-x7xdCepf3nX_TA1EZ-ItNl5n-j8BzB3EGRWXDvP5Q68TGpunjhKJ3kTkxRAMAm47UplYf6drkLJQCPPDP57a97aZmqnanNY09k_qIs0mZ8TKKFirJXNh0_AWoBt4T-i5NXsYZ_xcQ8sqbrzh12Npz7hBZvfXUFiRaKIDrsPSL3WYUQ0HRDk9l-sDNDQGi8NgaAumwFt7FmA6YRAmifXox6AvFqgj9Kafa2fSnUh8FJochiiftW1-ghzOnYNnRwoafUbgr0EY");'></div>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between mb-4">
+<h1 class="text-3xl font-bold text-slate-900 dark:text-white">Golden Retriever</h1>
+<span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">Available</span>
+</div>
+<div class="mb-6">
+<p class="text-4xl font-bold text-primary">Free</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4 border-t border-slate-200 dark:border-slate-800 pt-6">
+<div class="flex justify-between"><span class="text-slate-500 dark:text-slate-400">Type</span><span class="font-medium text-slate-800 dark:text-slate-200">Dog</span></div>
+<div class="flex justify-between"><span class="text-slate-500 dark:text-slate-400">Breed</span><span class="font-medium text-slate-800 dark:text-slate-200">Golden Retriever</span></div>
+<div class="flex justify-between"><span class="text-slate-500 dark:text-slate-400">Gender</span><span class="font-medium text-slate-800 dark:text-slate-200">Male</span></div>
+<div class="flex justify-between"><span class="text-slate-500 dark:text-slate-400">Age</span><span class="font-medium text-slate-800 dark:text-slate-200">2 years</span></div>
+<div class="flex justify-between"><span class="text-slate-500 dark:text-slate-400">Weight</span><span class="font-medium text-slate-800 dark:text-slate-200">65 lbs</span></div>
+<div class="flex justify-between"><span class="text-slate-500 dark:text-slate-400">Color</span><span class="font-medium text-slate-800 dark:text-slate-200">Golden</span></div>
+<div class="flex justify-between"><span class="text-slate-500 dark:text-slate-400">Location</span><span class="font-medium text-slate-800 dark:text-slate-200">San Francisco, CA</span></div>
+<div class="flex justify-between"><span class="text-slate-500 dark:text-slate-400">Listing Date</span><span class="font-medium text-slate-800 dark:text-slate-200">Listed 2 days ago</span></div>
+</div>
+<div class="mt-8 border-t border-slate-200 dark:border-slate-800 pt-6">
+<h2 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Description</h2>
+<p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Looking for a female Golden Retriever to breed with my male Golden Retriever. He is a purebred with a friendly and gentle temperament. He is up-to-date on all vaccinations and has a clean bill of health. Looking for a similar female to ensure healthy and happy puppies. Please contact me if you have a suitable match.
+                  </p>
+</div>
+<div class="mt-8 pt-6 border-t border-slate-200 dark:border-slate-800 flex items-center gap-4">
+<button class="flex-1 text-center py-3 px-6 bg-primary text-white font-bold rounded-lg hover:bg-primary/90 transition-colors">
+                    Contact Owner
+                  </button>
+<button class="flex items-center gap-2 py-3 px-6 bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-bold rounded-lg hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors">
+<span class="material-symbols-outlined">share</span>
+                    Share
+                  </button>
+</div>
+</div>
+</div>
+</div>
+<aside class="space-y-8">
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl shadow-lg">
+<h2 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Owner Information</h2>
+<div class="flex items-center gap-4">
+<div class="h-16 w-16 bg-center bg-no-repeat bg-cover rounded-full" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_ahq5ENTshFhvfhvlKiNBtJ89f9hnijqa2Y2RkDUGog9OLN8zmp_7Sxuf7bSy2WhE0WGpgVrufGaii79S6nkukuw-Vl_ldaqoEY6NgxlGEd_aZ0t6swvLO2xyX3UN7UxPET8EqFj9Gp8YipxQazzIHSt7GQrZZxKMDDp6Y0CuNlAh1b4YvCOpfW7AMKGBzNsPE3m48KUWCd9HK52sKJyF1v3EfHoOQKp6x17dv5u6KVP1GBf5WWfCYOAq7kPZdG4jM3VemLNkxOk");'></div>
+<div>
+<p class="font-bold text-lg text-slate-800 dark:text-slate-100">Emily Carter</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Joined 2021</p>
+</div>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl shadow-lg">
+<h2 class="text-xl font-bold text-slate-900 dark:text-white mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-amber-500">health_and_safety</span>
+                Safety Tips
+              </h2>
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Never send money online for a pet. Meet the pet and owner in person before making any decisions. If something seems off, trust your instincts and walk away. Report any suspicious activity to PetConnect.
+              </p>
+</div>
+</aside>
+</div>
+</main>
+<footer class="bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 mt-16">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-sm text-slate-500 dark:text-slate-400">
+<p>© 2024 PetConnect. All rights reserved.</p>
+</div>
+</footer>
+</div>
+
+
+</body></html>

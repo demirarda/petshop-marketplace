@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ürünler Yönetimi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ec1313",
+              "background-light": "#f8f6f6",
+              "background-dark": "#221010",
+            },
+            fontFamily: {
+              display: ["Public Sans"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-10 border-b border-primary/20 dark:border-primary/30">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<h1 class="text-xl font-bold text-black dark:text-white">
+              PetPal Admin
+            </h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAITdhZQZzgRhNHWgovhK8j2XVyLgeLj9_BjFVRa9aFVuknjcmO3Sw-yNb3z-7lO2cLkYAP2wnsVDIUZFaqJjy3pwdPGAXOuF5UDB65k5rcvTg-qs8HbWEleUsiAN4LgcwsSaDkVqfJEesefXW0PnSy-DLdv_5woX3JDPLVMKdkDLzhDZQQ_wGIjSvdZ2zhyUTuh1BCur2IKzN3Tp62u39k4caGXpUK1iAe03zb_mQzP-Gh4MeDUx-ynIUY7dcvbSKwbj5dbAfUUQE");'></div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="flex flex-col gap-8">
+<div class="flex flex-wrap justify-between items-start gap-4">
+<div>
+<h2 class="text-3xl font-bold text-black dark:text-white">
+                Ürünler
+              </h2>
+<p class="text-black/60 dark:text-white/60 mt-1">
+                Kataloğunuzdaki ürünleri yönetin.
+              </p>
+</div>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-primary/10 dark:bg-primary/20 hover:bg-primary/20 dark:hover:bg-primary/30 px-4 py-2 text-sm font-medium text-primary transition-colors">
+<span class="material-symbols-outlined text-base">
+                arrow_back
+              </span>
+<span>Dashboard'a Geri Dön</span>
+</button>
+</div>
+<div class="hidden bg-primary/10 dark:bg-primary/20 p-4 rounded-lg flex-wrap items-center justify-between gap-4" id="bulk-actions-bar">
+<p class="text-sm font-medium text-primary">
+<span id="selected-count">0</span> ürün seçildi
+            </p>
+<div class="flex flex-wrap gap-2">
+<button class="flex items-center gap-2 rounded bg-white dark:bg-background-dark px-3 py-1.5 text-xs font-medium text-black dark:text-white shadow-sm hover:bg-background-light/50 dark:hover:bg-white/10">
+                Aktif Et
+              </button>
+<button class="flex items-center gap-2 rounded bg-white dark:bg-background-dark px-3 py-1.5 text-xs font-medium text-black dark:text-white shadow-sm hover:bg-background-light/50 dark:hover:bg-white/10">
+                Pasif Et
+              </button>
+<button class="flex items-center gap-2 rounded bg-white dark:bg-background-dark px-3 py-1.5 text-xs font-medium text-black dark:text-white shadow-sm hover:bg-background-light/50 dark:hover:bg-white/10">
+                Öne Çıkar
+              </button>
+<button class="flex items-center gap-2 rounded bg-white dark:bg-background-dark px-3 py-1.5 text-xs font-medium text-black dark:text-white shadow-sm hover:bg-background-light/50 dark:hover:bg-white/10">
+                Öne Çıkarma
+              </button>
+<button class="flex items-center gap-2 rounded bg-red-500/80 hover:bg-red-500 px-3 py-1.5 text-xs font-medium text-white shadow-sm">
+<span class="material-symbols-outlined text-sm"> delete </span>
+                Sil
+              </button>
+</div>
+</div>
+<div class="overflow-x-auto bg-white dark:bg-background-dark rounded-lg shadow-sm">
+<table class="w-full text-sm text-left">
+<thead class="bg-background-light dark:bg-white/5 text-xs uppercase text-black/60 dark:text-white/60">
+<tr>
+<th class="p-4" scope="col">
+<div class="flex items-center">
+<input class="w-4 h-4 text-primary bg-background-light border-primary/40 rounded focus:ring-primary dark:focus:ring-primary dark:ring-offset-background-dark focus:ring-2 dark:bg-background-dark dark:border-primary/60" id="checkbox-all" type="checkbox"/>
+<label class="sr-only" for="checkbox-all">checkbox</label>
+</div>
+</th>
+<th class="px-6 py-3" scope="col">ID</th>
+<th class="px-6 py-3" scope="col">Başlık</th>
+<th class="px-6 py-3" scope="col">Fiyat</th>
+<th class="px-6 py-3" scope="col">Stok</th>
+<th class="px-6 py-3" scope="col">Durum</th>
+<th class="px-6 py-3" scope="col">Öne Çıkan</th>
+<th class="px-6 py-3" scope="col">Oluşturma Tarihi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-primary/20 dark:border-primary/30 hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="w-4 p-4">
+<div class="flex items-center">
+<input class="w-4 h-4 text-primary bg-background-light border-primary/40 rounded focus:ring-primary dark:focus:ring-primary dark:ring-offset-background-dark focus:ring-2 dark:bg-background-dark dark:border-primary/60" id="checkbox-table-1" type="checkbox"/>
+<label class="sr-only" for="checkbox-table-1">checkbox</label>
+</div>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">12345</td>
+<th class="px-6 py-4 font-medium text-black dark:text-white whitespace-nowrap" scope="row">Eco-Friendly Cat Litter</th>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">$19.99</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">150</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-green-500/10 text-green-500">Active</button>
+</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-blue-500/10 text-blue-500">Featured</button>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">2023-08-15</td>
+</tr>
+<tr class="border-b border-primary/20 dark:border-primary/30 hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="w-4 p-4">
+<div class="flex items-center">
+<input class="w-4 h-4 text-primary bg-background-light border-primary/40 rounded focus:ring-primary dark:focus:ring-primary dark:ring-offset-background-dark focus:ring-2 dark:bg-background-dark dark:border-primary/60" id="checkbox-table-2" type="checkbox"/>
+<label class="sr-only" for="checkbox-table-2">checkbox</label>
+</div>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">67890</td>
+<th class="px-6 py-4 font-medium text-black dark:text-white whitespace-nowrap" scope="row">Organic Dog Food</th>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">$29.99</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">200</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-green-500/10 text-green-500">Active</button>
+</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-500/10 text-gray-500">Not Featured</button>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">2023-08-16</td>
+</tr>
+<tr class="border-b border-primary/20 dark:border-primary/30 hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="w-4 p-4">
+<div class="flex items-center">
+<input class="w-4 h-4 text-primary bg-background-light border-primary/40 rounded focus:ring-primary dark:focus:ring-primary dark:ring-offset-background-dark focus:ring-2 dark:bg-background-dark dark:border-primary/60" id="checkbox-table-3" type="checkbox"/>
+<label class="sr-only" for="checkbox-table-3">checkbox</label>
+</div>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">11223</td>
+<th class="px-6 py-4 font-medium text-black dark:text-white whitespace-nowrap" scope="row">Interactive Cat Toy</th>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">$14.99</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">100</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-red-500/10 text-red-500">Inactive</button>
+</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-500/10 text-gray-500">Not Featured</button>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">2023-08-17</td>
+</tr>
+<tr class="border-b border-primary/20 dark:border-primary/30 hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="w-4 p-4">
+<div class="flex items-center">
+<input class="w-4 h-4 text-primary bg-background-light border-primary/40 rounded focus:ring-primary dark:focus:ring-primary dark:ring-offset-background-dark focus:ring-2 dark:bg-background-dark dark:border-primary/60" id="checkbox-table-4" type="checkbox"/>
+<label class="sr-only" for="checkbox-table-4">checkbox</label>
+</div>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">33445</td>
+<th class="px-6 py-4 font-medium text-black dark:text-white whitespace-nowrap" scope="row">Durable Dog Leash</th>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">$24.99</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">120</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-green-500/10 text-green-500">Active</button>
+</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-blue-500/10 text-blue-500">Featured</button>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">2023-08-18</td>
+</tr>
+<tr class="border-b border-primary/20 dark:border-primary/30 hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="w-4 p-4">
+<div class="flex items-center">
+<input class="w-4 h-4 text-primary bg-background-light border-primary/40 rounded focus:ring-primary dark:focus:ring-primary dark:ring-offset-background-dark focus:ring-2 dark:bg-background-dark dark:border-primary/60" id="checkbox-table-5" type="checkbox"/>
+<label class="sr-only" for="checkbox-table-5">checkbox</label>
+</div>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">55667</td>
+<th class="px-6 py-4 font-medium text-black dark:text-white whitespace-nowrap" scope="row">Bird Seed Mix</th>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">$9.99</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">80</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-green-500/10 text-green-500">Active</button>
+</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-500/10 text-gray-500">Not Featured</button>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">2023-08-19</td>
+</tr>
+<tr class="border-b border-primary/20 dark:border-primary/30 hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="w-4 p-4">
+<div class="flex items-center">
+<input class="w-4 h-4 text-primary bg-background-light border-primary/40 rounded focus:ring-primary dark:focus:ring-primary dark:ring-offset-background-dark focus:ring-2 dark:bg-background-dark dark:border-primary/60" id="checkbox-table-6" type="checkbox"/>
+<label class="sr-only" for="checkbox-table-6">checkbox</label>
+</div>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">77889</td>
+<th class="px-6 py-4 font-medium text-black dark:text-white whitespace-nowrap" scope="row">Small Animal Bedding</th>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">$12.99</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">90</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-red-500/10 text-red-500">Inactive</button>
+</td>
+<td class="px-6 py-4">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-500/10 text-gray-500">Not Featured</button>
+</td>
+<td class="px-6 py-4 text-black/60 dark:text-white/60">2023-08-20</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

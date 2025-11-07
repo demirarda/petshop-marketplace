@@ -1,0 +1,35 @@
+🚀 PetShop Marketplace iOS Simulator - BAŞLATMA KOMUTU
+
+Terminal'inizde bu komutu çalıştırın:
+
+cd /Users/ardademir/Desktop/pt-yns/mobile/petshop-expo && npx expo run:ios
+
+VEYA
+
+cd mobile/petshop-expo
+npx expo run:ios
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Bu komut:
+   1. iOS Simulator'u açar
+   2. Uygulamayı build eder
+   3. Simulator'a yükler
+   4. Çalıştırır
+
+📱 Ne göreceksiniz:
+   • Ana ekran: 2x2 grid
+   • Satış Platform (Mavi)
+   • Veteriner Hizmeti (Yeşil)  
+   • Kayıp Pet (Turuncu)
+   • Çiftleştirme (Mor)
+   • AI Asistan (Gradient)
+
+🔗 Backend:
+   php -S localhost:8000 -t public
+
+⏱️ İlk build 2-5 dakika sürebilir.
+Sonraki başlatmalar çok daha hızlı!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+

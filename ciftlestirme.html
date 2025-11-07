@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetConnect - Breeding Advertisements</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f20d0d",
+                        "background-light": "#f8f5f5",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .form-select {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23f20d0d' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .dark .form-select {
+             background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23f8f5f5' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-black dark:text-white">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-50 border-b border-primary/20 dark:border-primary/30">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center space-x-8">
+<a class="flex items-center space-x-2" href="#">
+<span class="material-symbols-outlined text-primary text-3xl">pets</span>
+<span class="text-xl font-bold">PetConnect</span>
+</a>
+<nav class="hidden md:flex items-center space-x-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Adoption</a>
+<a class="text-sm font-bold text-primary" href="#">Breeding</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Lost &amp; Found</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Shelters</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Veterinarians</a>
+</nav>
+</div>
+<div class="flex items-center space-x-4">
+<button class="hidden md:inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-full text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+                            New Ad
+                        </button>
+<div class="relative">
+<img alt="User Avatar" class="size-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiVtltd_stVNV0cFA1V0fWJJkmSeMR9V0xpLYVD03pKuQGO6X53PdvnMNtN9f6fmCRG9IM0xWDQkKCdzEW3X6ic_dHIA4N2LJv7HWDC8giaVbtPdSW7BXTobdI0ppUPlJCL2zcFpXC5GRHbOz24BRIIPZi_w09ngMEA50Ztc3y6T1ZpgNfpbU1QfTUCASx6QuwyZ6x0qLQHwf29TGmrT2oblY6NUNULOEYMgwFQ0aJHkSFzmrQkqKt-hNx9B7lZ-sALo0GyJBBbQU"/>
+<span class="absolute bottom-0 right-0 block h-2.5 w-2.5 rounded-full bg-primary ring-2 ring-background-light dark:ring-background-dark"></span>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="flex flex-col lg:flex-row gap-8">
+<aside class="w-full lg:w-1/4">
+<div class="p-6 bg-white dark:bg-background-dark rounded-xl shadow-sm border border-primary/10">
+<h2 class="text-xl font-bold mb-4">Filters</h2>
+<div class="space-y-4">
+<div>
+<label class="block text-sm font-medium text-black/60 dark:text-white/60" for="pet-type">Pet Type</label>
+<select class="form-select mt-1 block w-full pl-3 pr-10 py-2 text-base border-primary/20 dark:border-primary/30 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm rounded-lg bg-background-light dark:bg-background-dark" id="pet-type" name="pet-type">
+<option>All</option>
+<option>Dog</option>
+<option>Cat</option>
+<option>Bird</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-black/60 dark:text-white/60" for="gender">Gender</label>
+<select class="form-select mt-1 block w-full pl-3 pr-10 py-2 text-base border-primary/20 dark:border-primary/30 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm rounded-lg bg-background-light dark:bg-background-dark" id="gender" name="gender">
+<option>Any</option>
+<option>Male</option>
+<option>Female</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-black/60 dark:text-white/60" for="location">Location</label>
+<select class="form-select mt-1 block w-full pl-3 pr-10 py-2 text-base border-primary/20 dark:border-primary/30 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm rounded-lg bg-background-light dark:bg-background-dark" id="location" name="location">
+<option>All</option>
+<option>Istanbul</option>
+<option>Ankara</option>
+<option>Izmir</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-black/60 dark:text-white/60" for="price">Price</label>
+<select class="form-select mt-1 block w-full pl-3 pr-10 py-2 text-base border-primary/20 dark:border-primary/30 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm rounded-lg bg-background-light dark:bg-background-dark" id="price" name="price">
+<option>All</option>
+<option>Free</option>
+<option>Paid</option>
+</select>
+</div>
+</div>
+</div>
+</aside>
+<div class="w-full lg:w-3/4">
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6">
+<div class="mb-4 sm:mb-0">
+<h1 class="text-3xl font-extrabold tracking-tight">Breeding Advertisements</h1>
+<p class="mt-1 text-black/60 dark:text-white/60">Find the perfect match for your pet. Connect with other owners.</p>
+</div>
+<button class="md:hidden flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-full text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+                            New Ad
+                        </button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-sm border border-primary/10 hover:shadow-lg transition-shadow duration-300">
+<div class="relative">
+<img alt="Golden Retriever" class="h-56 w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVIMmlzbn9T2AZKV7lj8Nr00c77ydKsfDUdenn3HkTNZibMoPvbaJlLU5TI5u_TUvBVbGBo5W_XZgwbIgqf6nrA-wVHAig5OtZONh_Xa48XWOpkuqtVUgjeMIhtEmZx9vFS5UegVykjn1ip8MsYrdAN_u8qJKnJ2VG0hVE-T-QmoWMbxKmoKVtp31rA7y6R0NvBfeNzc8NaWArfiWd0RTmTvaAyrFl_CYuWrFSGdgCFnFyJ9hONErr8obWrBfJ5iLXeGckzmazr1o"/>
+<div class="absolute top-2 left-2 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-full">Active</div>
+</div>
+<div class="p-4">
+<h3 class="text-lg font-bold">Buddy, Golden Retriever</h3>
+<p class="text-sm text-black/60 dark:text-white/60 mt-1">Male, 2 years old, Istanbul</p>
+<p class="text-sm font-semibold text-primary mt-2">Free</p>
+<p class="text-sm text-black/70 dark:text-white/70 mt-2 h-10 overflow-hidden">Looking for a lovely female Golden Retriever for my energetic and friendly boy...</p>
+<div class="flex justify-between items-center mt-4">
+<a class="text-sm font-medium text-primary hover:underline" href="#">View Details</a>
+<span class="text-xs text-black/50 dark:text-white/50">2 days ago</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-sm border border-primary/10 hover:shadow-lg transition-shadow duration-300">
+<div class="relative">
+<img alt="Labrador" class="h-56 w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtiWYHpQM9Wb6vdI_M_ecddnztRf5IIFcfRGlVt_C6MIKitC_NAKVPLyYxj2CwEBVcjIr9oz0KknRMKJFRE246sD637TpouQKPl-0OQRjUfDtElMifOSeVvRq8eLezk1JccNG4bH-U3fNOKClP1Ef4sjVJ7ViycX5KI6nZj9rR5U4Nh5hkfwVxodmCqJwaAdApzZUhGKHus9Atj5lN0F53qbfDAJGm_XJlA1ZrPpxuWjoOWxPz-m_g7leWU10qG8EIqVRyhI398cs"/>
+<div class="absolute top-2 left-2 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-full">Active</div>
+</div>
+<div class="p-4">
+<h3 class="text-lg font-bold">Bella, Labrador</h3>
+<p class="text-sm text-black/60 dark:text-white/60 mt-1">Female, 3 years old, Ankara</p>
+<p class="text-sm font-semibold text-black dark:text-white mt-2">Paid</p>
+<p class="text-sm text-black/70 dark:text-white/70 mt-2 h-10 overflow-hidden">Bella is a beautiful and healthy Labrador with a calm temperament...</p>
+<div class="flex justify-between items-center mt-4">
+<a class="text-sm font-medium text-primary hover:underline" href="#">View Details</a>
+<span class="text-xs text-black/50 dark:text-white/50">5 days ago</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-sm border border-primary/10 hover:shadow-lg transition-shadow duration-300">
+<div class="relative">
+<img alt="Persian Cat" class="h-56 w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-6DCY754J1CEuQ5Q60sTbQjHtyOR96et3owKSw8Z2ALGih45ggHSVoJRKLV-q5PPXDzE9LzRdFGQM8W1FZf9Ra3J2RgET26YxZwaBBzlZcZ1JEMaMO_5XnD2-SUtyiMoiq4dY7n5_JinJ7-UPG-uHaUVcdRM_aMXn--W5rKaWXxH2yhPAa-TLfKjqsjjllqmjslH1SoTflQmy5W8k8M1G9xw_7EJhfkWABspHchoEJctIJjVhqlyId_EOhm_DPVhb4kVXn9e3ScE"/>
+<div class="absolute top-2 left-2 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Sold</div>
+</div>
+<div class="p-4">
+<h3 class="text-lg font-bold">Whiskers, Persian Cat</h3>
+<p class="text-sm text-black/60 dark:text-white/60 mt-1">Male, 4 years old, Izmir</p>
+<p class="text-sm font-semibold text-primary mt-2">Free</p>
+<p class="text-sm text-black/70 dark:text-white/70 mt-2 h-10 overflow-hidden">A majestic Persian cat with a stunning white coat. He has already found a mate.</p>
+<div class="flex justify-between items-center mt-4">
+<a class="text-sm font-medium text-primary hover:underline" href="#">View Details</a>
+<span class="text-xs text-black/50 dark:text-white/50">1 week ago</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-sm border border-primary/10 hover:shadow-lg transition-shadow duration-300">
+<div class="relative">
+<img alt="Siamese Cat" class="h-56 w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA3ESqQn5x1GfWGS-cHZLbrtMTCNDCsfwhoebqqYKZJZPsD6xM4xpapt4g2UO-9sQFHuuwd9pq89Ms5zhS0jymzgBMTyu66kGyTFGh0rX28zNsrTq8v2tPZGxh7okzNI87Sqc1sjEvDtulwkmnbmX5e4YvWUJsz7wGx3wDdCD5_qpDIo2zwUnZpzNGo_vNmCHHqa-vErgBgEfHpWglY5VAiQN5QIqvnUnBYrIZAXX5EgiEUj53lzE8fhug8qgsrn0bDYvnmMvXvtI"/>
+<div class="absolute top-2 left-2 bg-gray-500 text-white text-xs font-bold px-2 py-1 rounded-full">Inactive</div>
+</div>
+<div class="p-4">
+<h3 class="text-lg font-bold">Snowy, Siamese Cat</h3>
+<p class="text-sm text-black/60 dark:text-white/60 mt-1">Female, 1 year old, Antalya</p>
+<p class="text-sm font-semibold text-black dark:text-white mt-2">Paid</p>
+<p class="text-sm text-black/70 dark:text-white/70 mt-2 h-10 overflow-hidden">Elegant Siamese with striking blue eyes. Ad is currently paused.</p>
+<div class="flex justify-between items-center mt-4">
+<a class="text-sm font-medium text-primary hover:underline" href="#">View Details</a>
+<span class="text-xs text-black/50 dark:text-white/50">2 weeks ago</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-sm border border-primary/10 hover:shadow-lg transition-shadow duration-300">
+<div class="relative">
+<img alt="German Shepherd" class="h-56 w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC03ZhqWyukeugG4wyK6as9WWqT-KVNbm_fiDrZnURGITm1wzZKS4PW-_qaxxRQ8P4Q2ykjaKnqaTVPbFFwqNnixwFVOgFOY9NB2rYJNl1CQQonlbboJjChSHfTnPmDFZgJ1kWxcX7oSYbfYWikKd-ztxAMOhZnZ1R9L-0y36t2Zm-IyLpE2DwjIeeNDCDyZ32CupgqoSfa9xckFhrl0_aaE_1i-Iy9yKLsjfGsdxzbbBUYiC3vJc6gTGTj_rgpKW-MO7Pj3NIM5vQ"/>
+<div class="absolute top-2 left-2 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-full">Active</div>
+</div>
+<div class="p-4">
+<h3 class="text-lg font-bold">Max, German Shepherd</h3>
+<p class="text-sm text-black/60 dark:text-white/60 mt-1">Male, 5 years old, Bursa</p>
+<p class="text-sm font-semibold text-primary mt-2">Free</p>
+<p class="text-sm text-black/70 dark:text-white/70 mt-2 h-10 overflow-hidden">Max is a strong and intelligent dog, a perfect specimen of his breed...</p>
+<div class="flex justify-between items-center mt-4">
+<a class="text-sm font-medium text-primary hover:underline" href="#">View Details</a>
+<span class="text-xs text-black/50 dark:text-white/50">3 weeks ago</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-sm border border-primary/10 hover:shadow-lg transition-shadow duration-300">
+<div class="relative">
+<img alt="Beagle" class="h-56 w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJYbiafiXJAmgQH2VCIk49Gr4_9xekOPU80k_Z3oRVH_NHKh3FKyxvmasxTjDedyD22nl_GvVCUReylIj36nx2LA6v14JYkNVwrPc1ZpSspf6FinZXYIljK9PDDfPOBe-sXzRylgkJRf-YmW5RmAQ6FQM1eaTS5D_plmkAp08CXYAckssTvLrZossyXL6rJoS6HcYm74eHlwS6ah0F6d98Ro0jhtOh-7oAsuD4u9BhgF0De4FMeYbq0oM-T8VJpoVkmEqM_I8GiVI"/>
+<div class="absolute top-2 left-2 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-full">Active</div>
+</div>
+<div class="p-4">
+<h3 class="text-lg font-bold">Charlie, Beagle</h3>
+<p class="text-sm text-black/60 dark:text-white/60 mt-1">Male, 2 years old, Adana</p>
+<p class="text-sm font-semibold text-black dark:text-white mt-2">Paid</p>
+<p class="text-sm text-black/70 dark:text-white/70 mt-2 h-10 overflow-hidden">Playful and curious Beagle looking for a female companion.</p>
+<div class="flex justify-between items-center mt-4">
+<a class="text-sm font-medium text-primary hover:underline" href="#">View Details</a>
+<span class="text-xs text-black/50 dark:text-white/50">1 month ago</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex justify-center mt-8">
+<nav aria-label="Pagination" class="flex items-center space-x-2">
+<a class="relative inline-flex items-center px-2 py-2 rounded-lg border border-primary/20 bg-background-light dark:bg-background-dark text-sm font-medium text-black/60 dark:text-white/60 hover:bg-primary/10" href="#">
+<span class="material-symbols-outlined">chevron_left</span>
+</a>
+<a aria-current="page" class="relative z-10 inline-flex items-center justify-center size-10 text-sm font-bold text-white bg-primary rounded-full" href="#">1</a>
+<a class="relative inline-flex items-center justify-center size-10 text-sm font-medium text-black/60 dark:text-white/60 hover:bg-primary/10 rounded-full" href="#">2</a>
+<a class="relative inline-flex items-center justify-center size-10 text-sm font-medium text-black/60 dark:text-white/60 hover:bg-primary/10 rounded-full" href="#">3</a>
+<span class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-black/60 dark:text-white/60">...</span>
+<a class="relative inline-flex items-center justify-center size-10 text-sm font-medium text-black/60 dark:text-white/60 hover:bg-primary/10 rounded-full" href="#">8</a>
+<a class="relative inline-flex items-center px-2 py-2 rounded-lg border border-primary/20 bg-background-light dark:bg-background-dark text-sm font-medium text-black/60 dark:text-white/60 hover:bg-primary/10" href="#">
+<span class="material-symbols-outlined">chevron_right</span>
+</a>
+</nav>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
